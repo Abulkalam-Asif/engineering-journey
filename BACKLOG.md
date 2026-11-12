@@ -1,0 +1,59 @@
+# Backlog
+
+Last updated: 2026-11-12
+
+Things still to do or decide. Each item has a stable ID (B-001, B-002, ...). Never reuse an ID. When an item is finished, move it to "Done" with its date and add a line to WORKLOG.md.
+
+Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
+
+## CV: facts to confirm (golden rule: everything must be defendable in an interview)
+
+| ID | Item | Status |
+|---|---|---|
+| B-003 | Audit the rest of the Skills list and keep only what is defendable: GraphQL, Redux Toolkit, Jest, Playwright, Selenium, n8n, Retell AI, Azure Functions, Heroku, Netlify. (PostgreSQL is settled, see Done.) | open |
+
+## CV: new content
+
+| ID | Item | Status |
+|---|---|---|
+| B-007 | Rewrite the Innovexle section to include every major feature built since 2026-02. Start with the current four bullets (Customer Support, security fixes, Promo Codes & Discounts, market-specific pricing), then add the rest. You list the features; we turn each into a defendable bullet. Waiting for your daily task report covering the whole time at Innovexle (about 9.5 months). Also name exactsolution.com and b2b.exactsolution.com on the CV. Report received 2026-11-12 and digested in `work/innovexle/work-summary.md`. Next: you pick which themes to feature; we draft bullets together. | in progress |
+| B-008 | Add a dedicated CV section on the Claude Code custom workflow: how it works, how it raised speed and efficiency, how it reduced usage. Waiting for you to explain the workflow. | blocked |
+| B-016 | Add the recent PostgreSQL + TypeORM project to the CV. Needed from you: project name, what it does, what you built, whether NestJS was used, the schema and queries you wrote. | blocked |
+| B-017 | Clean `work/innovexle/daily-report.md` only if wanted: 8 stray "Muhammad Ali / Admin" lines, 3 duplicate lines, truncated lines, and a pasted chat message. The digest does not depend on it. | open |
+| B-019 | Check the Innovexle CV stack against the report: "AWS EC2" is not evidenced there, and neither are GraphQL, Playwright, Selenium, n8n, Retell AI. Confirm where each comes from or drop it. | open |
+| B-020 | Prepare interview answers about the work setup (who the manager and team were, who can act as a reference), because the CV will name the live sites. | open |
+| B-021 | Find or create the editable source of the CV (which tool made the PDF?) and keep it in `cv/`. | blocked |
+| B-022 | Before the first push, redact the obfuscated production admin path (about line 1377 of `daily-report.md`) and the production database names (about line 301). | open |
+| B-023 | Decide whether any GitHub contribution number goes on the CV (personal 931, company account 1,068, see `cv/evidence.md`). Confirm you can vouch for the company account's activity as your own work. | open |
+
+## Project setup
+
+| ID | Item | Status |
+|---|---|---|
+| B-009 | Document the Claude Code workflow in `workflow/claude-code-workflow.md` once you have explained it. | blocked |
+| B-010 | Set the new job-search timeline. The Sep-Oct plan has lapsed (details in `job-search/timeline-and-compensation.md`). | blocked |
+| B-011 | Repo name `engineering-journey`; local folder renamed on 2026-11-12. `git init` and the first local commit are done (2026-11-12, nothing pushed). Remaining: create the private GitHub repo and push, after B-022 is done. The admin path and database names from B-022 are already inside the first commit, so redact them and amend or rewrite that commit before the first push. (Visibility decided on 2026-11-12: private.) | open |
+| B-012 | Record the exact project dates. The file metadata only shows 2026-09-20. | blocked |
+
+## Skills refresh (from the original plan; progress unknown)
+
+| ID | Item | Status |
+|---|---|---|
+| B-013 | Web fundamentals and system architecture revision. | open |
+| B-014 | Manual coding practice, no AI generation. | open |
+| B-015 | SQL / PostgreSQL revision for interviews. Now a priority: PostgreSQL is going on the CV, so it must be defendable. | open |
+
+## Done
+
+| ID | Item | Done on |
+|---|---|---|
+| - | Renamed AGENTS.md to CLAUDE.md; created BACKLOG, WORKLOG and WORKFLOW | 2026-11-12 |
+| - | Merged the private details into CLAUDE.md after the repo was confirmed private | 2026-11-12 |
+| B-018 | `tasks.json` (client's vulnerability export) deleted by the user; not needed now that the daily report is digested | 2026-11-12 |
+| - | Restructured the repo into `cv/`, `work/innovexle/`, `workflow/` and `job-search/`; CLAUDE.md reduced to a map | 2026-11-12 |
+| B-001 | SoftBuses end date: keep 01/2026 on the CV (startup actually closed 2025-11; user will explain if asked) | 2026-11-12 |
+| B-002 | SoftBuses title: keep "Associate Software Engineer" (user will defend it through their skills) | 2026-11-12 |
+| B-005 | Freelance entry stays "08/2023 - Present" (still active) | 2026-11-12 |
+| B-004 | Summary keeps "2+ years", counted from jobs only (from 2024-07). Freelancing is not counted | 2026-11-12 |
+| B-006 | Products worked on: B2C site and B2B site; ExactSyn is the staging environment of the B2B site. Exactflow and i-focus.pl are not the user's work | 2026-11-12 |
+| - | PostgreSQL stays on the CV (recent PostgreSQL + TypeORM project; details in B-016, SQL prep in B-015) | 2026-11-12 |

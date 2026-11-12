@@ -1,0 +1,58 @@
+# engineering-journey
+
+Last updated: 2026-11-12 (created 2026-09-20). Repo name chosen and local folder renamed on 2026-11-12; not a git repo yet (BACKLOG B-011).
+
+## Purpose
+1. A permanent, private record of an engineering career over several years: CVs, work evidence, interview preparation, learning notes and the Claude Code workflow used to build it all.
+2. Near-term goal: move from Associate Software Engineer to **Software Engineer**. The same repo is reused for every later job change.
+
+Context lives in files, not in chats. Any chat can be deleted and a new one picks up from these files.
+
+## Repo map
+```text
+CLAUDE.md                 this file: purpose, map, protocol, rules
+BACKLOG.md                open tasks, open questions, decisions waiting on the user
+WORKLOG.md                dated history of what was done (newest first)
+cv/                       every CV version and the reasons behind each claim
+  decisions.md            what the CV claims and why it is defendable
+  career-timeline.md      the true career history
+  evidence.md             numbers that can go on a CV, with sources and caveats
+  *.pdf                   dated CV files: <variant>-<yyyy-mm>.pdf
+work/<employer>/          one folder per employer
+  overview.md             role, products, context
+  daily-report.md         raw daily reports (source of truth, never edited)
+  work-summary.md         themed digest of the reports
+job-search/               timeline, compensation, applications
+workflow/                 the Claude Code workflow, written up
+```
+Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topic notes) are added when their first content arrives. A folder may get its own `CLAUDE.md` with rules for working in it.
+
+## Session protocol
+- **Start:** read this file, `BACKLOG.md`, the latest entries in `WORKLOG.md`, and the `CLAUDE.md` of the folder being worked in, if there is one.
+- **During:** work in small steps. Finish, explain and verify one step before starting the next.
+- **End (or when asked):** add a dated entry at the top of `WORKLOG.md` (done, files changed, decisions, next step) and update statuses in `BACKLOG.md`.
+- Use absolute dates (YYYY-MM-DD). Never "today" or "last month".
+
+## Conventions
+- Root context files are uppercase (`CLAUDE.md`, `BACKLOG.md`, `WORKLOG.md`). Everything else is lowercase-kebab-case inside a folder.
+- Every fact has one owning file. When it changes, update that file instead of repeating it elsewhere.
+- Raw sources (daily reports) are never edited; summaries are derived from them.
+- Adding a file or folder means updating the repo map above.
+
+## Who
+- **M. Abulkalam Asif.** Full-stack: MERN, Next.js, Firebase, React Native.
+- **Databases:** strong SQL theory (Oracle, PL/SQL) from university, rusty in practice. Mostly NoSQL since, plus one recent PostgreSQL + TypeORM project (BACKLOG B-016).
+- **Dev style:** uses AI heavily for code generation; strong architecture grasp; manual coding needs refreshing. Has built and is refining a custom Claude Code workflow (`workflow/`).
+- **Now:** Associate Software Engineer at Innovexle since 2026-02-02 (`work/innovexle/overview.md`).
+
+## Current goals
+1. **CV revamp** (`cv/decisions.md`): add every major feature from `work/innovexle/work-summary.md`, plus a Claude Code workflow section.
+2. **Skills refresh:** web fundamentals, system architecture, manual coding, SQL and PostgreSQL.
+3. **Document the workflow** in `workflow/claude-code-workflow.md`.
+4. **Set the new job-search timeline** (`job-search/timeline-and-compensation.md`).
+
+## Rules
+- Nothing confidential from an employer or client goes onto a CV: no vulnerability details, internal URLs, customer data or credentials. The repo is private, but a CV is not.
+- Credentials and secrets never go into any file here.
+- Do not claim anything on a CV that the user cannot explain in detail.
+- Explain everything that gets built, so the user understands it.
