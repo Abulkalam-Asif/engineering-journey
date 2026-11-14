@@ -12,12 +12,21 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 |---|---|---|
 | B-003 | Audit the rest of the Skills list and keep only what is defendable: GraphQL, Redux Toolkit, Jest, Playwright, Selenium, n8n, Retell AI, Azure Functions, Heroku, Netlify. (PostgreSQL is settled, see Done.) | open |
 
+| B-024 | `cv/full-stack-rn.pdf` is the OLD CV from the early-2026 job search (before Innovexle); the MERN CV was updated later (confirmed by the user 2026-11-13). It contradicts the true timeline and the MERN CV, so it must be rebuilt from the pool, not patched: no Innovexle entry; SoftBuses "Software Engineer" 06/2024 - Present; "Associate Software Engineer" 06/2023 - 06/2024; freelance 01/2022 - Present; summary "2 years". Also lists EmpLearnings.com with no entry, and unaudited skills (Lambda, Microsoft SQL, make.com, ElevenLabs, Railway, Nginx, PM2). Do not send it until it matches `cv/career-timeline.md`. | blocked |
+
+## WAMO Labs referral (time-sensitive)
+
+| ID | Item | Status |
+|---|---|---|
+| B-027 | CV for WAMO Labs, target 2026-11-14 or 2026-11-15. Positioned as Software Engineer (titles on the CV stay factual). Notes and answers in `job-search/wamo-labs.md`. Steps: 1) skills audit (B-003, B-019), because every listed skill gets probed; 2) Innovexle bullets for the strongest themes (B-007), which carry the "Software Engineer" case; 3) AI section: level 0; 4) create `cv/variants/wamo-labs.json`, build, review; 5) send the PDF to Hasnain. | in progress |
+| B-028 | Prepare the WAMO Labs interview fundamentals: OOP pillars, overloading and overriding, basic DSA, SQL vs NoSQL and small queries, a simple coding or logic problem. About an hour per topic, as Hasnain said. Overlaps B-014 and B-015. Create `interview/` for the notes. | open |
+
 ## CV: new content
 
 | ID | Item | Status |
 |---|---|---|
 | B-007 | Rewrite the Innovexle section to include every major feature built since 2026-02. Start with the current four bullets (Customer Support, security fixes, Promo Codes & Discounts, market-specific pricing), then add the rest. You list the features; we turn each into a defendable bullet. Waiting for your daily task report covering the whole time at Innovexle (about 9.5 months). Also name exactsolution.com and b2b.exactsolution.com on the CV. Report received 2026-11-12 and digested in `work/innovexle/work-summary.md`. Next: you pick which themes to feature; we draft bullets together. | in progress |
-| B-008 | Add a dedicated CV section on the Claude Code custom workflow: how it works, how it raised speed and efficiency, how it reduced usage. Waiting for you to explain the workflow. | blocked |
+| B-008 | Add a dedicated CV section on the Claude Code custom workflow: how it works, how it raised speed and efficiency, how it reduced usage. Waiting for you to explain the workflow. Section is opt-in per company at three levels; framework in `cv/decisions.md`. The build slot (`aiSection` in `cv/content.json`) is ready and empty. Before writing it, confirm whether the workflow is yours or Innovexle's to describe. | blocked |
 | B-016 | Add the recent PostgreSQL + TypeORM project to the CV. Needed from you: project name, what it does, what you built, whether NestJS was used, the schema and queries you wrote. | blocked |
 | B-017 | Clean `work/innovexle/daily-report.md` only if wanted: 8 stray "Muhammad Ali / Admin" lines, 3 duplicate lines, truncated lines, and a pasted chat message. The digest does not depend on it. | open |
 | B-019 | Check the Innovexle CV stack against the report: "AWS EC2" is not evidenced there, and neither are GraphQL, Playwright, Selenium, n8n, Retell AI. Confirm where each comes from or drop it. | open |
@@ -33,7 +42,9 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 | B-009 | Document the Claude Code workflow in `workflow/claude-code-workflow.md` once you have explained it. | blocked |
 | B-010 | Set the new job-search timeline. The Sep-Oct plan has lapsed (details in `job-search/timeline-and-compensation.md`). | blocked |
 | B-011 | Repo name `engineering-journey`; local folder renamed on 2026-11-12. `git init` and the first local commit are done (2026-11-12, nothing pushed). Remaining: create the private GitHub repo and push, after B-022 is done. The admin path and database names from B-022 are already inside the first commit, so redact them and amend or rewrite that commit before the first push. (Visibility decided on 2026-11-12: private.) | open |
-| B-012 | Record the exact project dates. The file metadata only shows 2026-09-20. | blocked |
+| B-012 | Record the exact project dates. The file metadata only shows 2026-09-20. The user will finalise dates (2026-11-13). Open conflicts between the old RN CV and `cv/career-timeline.md`: SoftBuses start 06/2024 vs 2024-07; "Associate" 06/2023 - 06/2024 vs not in timeline; freelance start 01/2022 vs 2023-08; title "Software Engineer" vs "Associate Software Engineer". Also the dates of each SoftBuses project. | blocked |
+| B-026 | CV pipeline. First version built 2026-11-13: `cv/content.json`, `cv/variants/mern.json`, `cv/template.css`, `cv/build.mjs`. It reproduces the current MERN CV exactly (same words, 2 pages). Remaining: you review the layout against FlowCV; add `react-native` variant once its dates are final (B-012, B-024); rename the old PDFs; retire FlowCV when satisfied. | in progress |
+| B-025 | JoinBarber (React Native CLI) was a small job: 3-4 days, the client left before the end (user, 2026-11-13). Keep it off the CV or give it one short, honest line; never a lead project. The "15+ screens" claim needs checking against what was really finished. City Online Mart stays the main React Native evidence. | open |
 
 ## Skills refresh (from the original plan; progress unknown)
 

@@ -6,6 +6,91 @@ Entry format: what was done, files changed, decisions made (and why), next step.
 
 ---
 
+## 2026-11-13: Two CV variants reviewed
+
+**Done**
+- You created `cv/full-stack-mern.pdf` and `cv/full-stack-rn.pdf` in two FlowCV accounts (free plan allows one CV each); photos removed from both. I read both.
+- MERN CV is the old CV unchanged (Innovexle still 4 bullets), dates match `cv/career-timeline.md` and the decisions.
+- RN CV is stale and contradicts the timeline (see B-024). You confirmed it is the old CV from the early-2026 job search; the MERN CV is the later one. Dates will be finalised later (B-012).
+- JoinBarber was a 3-4 day job and the client left, so it is a small project (B-025).
+
+**Decisions (proposed, awaiting your yes)**
+- Two variants (web master, React Native) built from one pool of vetted bullets, not one blended CV.
+- Move from FlowCV to a content file plus HTML template, so per-company CVs are selections from the pool.
+- Rename the PDFs to `<variant>-<yyyy-mm>.pdf` once confirmed.
+
+---
+
+## 2026-11-14 (evening): Answers recorded, review tiers, tiered commits
+
+- Recorded your WAMO Labs answers in `job-search/wamo-labs.md`: apply as Software Engineer (most open roles are Associate, about 100K), stack Node/Next.js/PostgreSQL/AWS, AI allowed, 3 to 4 rounds, CV due today or tomorrow. B-027 is in progress.
+- Decided: job titles on the CV stay factual; "Software Engineer" is only the target in the header. First WAMO CV has no AI section.
+- Added "Review tiers" to CLAUDE.md: four tiers, one commit per tier with a prefix (`review:`, `notes:`, `tooling:`, `context:`). Committed the pending work as four commits.
+- Next: skills audit (B-003, B-019), then Innovexle bullets (B-007), then the `wamo-labs` variant.
+
+---
+
+## 2026-11-14 (later): WAMO Labs referral noted
+
+**Done**
+- You shared your chat with Hasnain Shehzad (Urdu voice notes, already transcribed in the paste). He will refer you to WAMO Labs and wants your CV in a couple of days.
+- Wrote `job-search/wamo-labs.md`: the referral, his advice about AI and Claude workflows, the interview structure (OOP, DSA, SQL vs NoSQL, a simple coding problem), the CV implications and the open questions for him.
+- Recorded your own description of your workflow in `workflow/claude-code-workflow.md` (first real input for B-008/B-009).
+- Added B-027 (WAMO Labs CV) and B-028 (interview fundamentals); noted the nickname "Moon" in CLAUDE.md.
+
+**Decisions (proposed, not confirmed)**
+- WAMO Labs CV: AI section at level 0, or at most "light"; lead with fundamentals and ownership; audit every listed skill first, because they will be probed.
+
+**Next**
+- You answer Hasnain's open questions, then we do the minimum skills audit and build the `wamo-labs` variant.
+
+---
+
+## 2026-11-14: CV layout polish and AI-section slot
+
+**Done**
+- Added line icons (contact items and section titles; inline SVG, no text), a label column for Skills, company-first job headers (company and dates on one line, role and place below), muted stack text on project titles, and four themes (`blue`, `teal`, `slate`, `mono`).
+- Variants can now set `sections` (order), `theme` and `ai`. Built an opt-in AI section: `aiSection.versions` in `cv/content.json` is empty on purpose, and the build refuses to draw the section while it is empty (tested).
+- Verified: still 2 pages and the same words as the FlowCV PDF.
+- Wrote the three-level AI-section framework and content rules in `cv/decisions.md`.
+
+**Decisions**
+- Section order stays Summary, Skills, Experience, Education; the AI section sits next to Experience when used.
+
+**Next**
+- You choose theme and review the layout. The AI section waits for your explanation of the workflow (B-008).
+
+---
+
+## 2026-11-13 (build): First generated CV
+
+**Done**
+- You asked to build the CV from the current content first and discuss bullets later.
+- Created `cv/content.json` (the current MERN CV copied exactly, with IDs), `cv/variants/mern.json`, `cv/template.css` and `cv/build.mjs`. Run `node cv/build.mjs mern` to get `cv/build/mern.html` and `cv/build/mern.pdf` (printed by Chrome, no npm packages).
+- Verified: 2 A4 pages; the extracted words match the FlowCV PDF (only line-wrap hyphens differ); single column, real text, no icons or images.
+- Added `.gitignore` for `cv/build/`; updated the CLAUDE.md map and fixed its stale git line.
+
+**Decisions**
+- JSON instead of YAML for the content file, so the script needs no packages.
+- Contact icons and the two-column skills block from FlowCV were dropped for ATS safety; skills are one line per group.
+- The content still has the open issues (AWS EC2 and other unaudited skills, old four Innovexle bullets). They were copied as is, not fixed.
+
+**Next**
+- You review `cv/build/mern.pdf`. Then the React Native variant (needs final dates), and bullets later as agreed.
+
+---
+
+## 2026-11-13 (later): CV structure approved
+
+**Done**
+- You approved: two variants, one bullet pool, HTML template, FlowCV as fallback. Recorded in `cv/decisions.md` (new section) with the CV file table updated. Added B-026 (build the pipeline).
+- Drafted candidate bullets for the promo codes theme, each with the question you must be able to answer in an interview.
+
+**Next**
+- You mark each promo bullet keep, soften or drop. Then the pool file is created with the keepers.
+
+---
+
 ## 2026-11-12 (commit): First commit
 
 **Done**

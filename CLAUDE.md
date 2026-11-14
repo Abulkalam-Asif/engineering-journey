@@ -1,6 +1,6 @@
 # engineering-journey
 
-Last updated: 2026-11-12 (created 2026-09-20). Repo name chosen and local folder renamed on 2026-11-12; not a git repo yet (BACKLOG B-011).
+Last updated: 2026-11-12 (created 2026-09-20). Local git repo since 2026-11-12, not pushed yet (BACKLOG B-011).
 
 ## Purpose
 1. A permanent, private record of an engineering career over several years: CVs, work evidence, interview preparation, learning notes and the Claude Code workflow used to build it all.
@@ -17,7 +17,11 @@ cv/                       every CV version and the reasons behind each claim
   decisions.md            what the CV claims and why it is defendable
   career-timeline.md      the true career history
   evidence.md             numbers that can go on a CV, with sources and caveats
-  *.pdf                   dated CV files: <variant>-<yyyy-mm>.pdf
+  content.json            the pool of CV facts: every bullet once, with an ID
+  variants/*.json         one file per CV: picks and orders items from the pool
+  template.css, build.mjs the layout and the script: `node cv/build.mjs <variant>`
+  build/                  generated HTML and PDF (git-ignored, rebuilt any time)
+  *.pdf                   finished CV files: <variant>-<yyyy-mm>.pdf
 work/<employer>/          one folder per employer
   overview.md             role, products, context
   daily-report.md         raw daily reports (source of truth, never edited)
@@ -33,6 +37,22 @@ Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topi
 - **End (or when asked):** add a dated entry at the top of `WORKLOG.md` (done, files changed, decisions, next step) and update statuses in `BACKLOG.md`.
 - Use absolute dates (YYYY-MM-DD). Never "today" or "last month".
 
+## Review tiers (what the user must read)
+The user reviews changes in VS Code source control and cannot read everything. Every file belongs to one tier. One commit holds files of one tier only, and its message starts with the tier prefix, so the commit list shows what needs reading.
+
+| Tier | Prefix | What it is | Files |
+|---|---|---|---|
+| 1 Review | `review:` | Facts that go to employers, or hurt if wrong. Read every change. | `cv/content.json`, `cv/variants/*.json`, finished `cv/*.pdf`, `cv/career-timeline.md`, `cv/evidence.md`, `cv/decisions.md`, `job-search/timeline-and-compensation.md`, the Rules section of this file |
+| 2 Skim | `notes:` | Notes about the user and their work. Skim when flagged. | `work/*/overview.md`, `work/*/work-summary.md`, other `job-search/*.md`, `workflow/`, `interview/`, `learning/` |
+| 3 Check output | `tooling:` | Tooling. Judge by what it produces (open the PDF), not by reading code. | `cv/build.mjs`, `cv/template.css` |
+| 4 Claude's context | `context:` | Never needs review. | `BACKLOG.md`, `WORKLOG.md`, the rest of this file, `.gitignore` |
+| Raw | | The user's own sources. Claude never edits them. | `work/*/daily-report.md` |
+
+- At the end of every turn that changed files, Claude states: "Review: ... Skim: ... Nothing else needs your eyes." For a Tier 1 change it names the exact rows or lines changed.
+- A new file needs a repo-map line, a tier, and a reason it cannot be a section of an existing file.
+- `WORKLOG.md` entries stay short (about 6 lines). `BACKLOG.md` items stay one line each; finished items move to the worklog, and old worklog entries get compressed into summaries when they pile up.
+- Generated output is git-ignored.
+
 ## Conventions
 - Root context files are uppercase (`CLAUDE.md`, `BACKLOG.md`, `WORKLOG.md`). Everything else is lowercase-kebab-case inside a folder.
 - Every fact has one owning file. When it changes, update that file instead of repeating it elsewhere.
@@ -40,7 +60,7 @@ Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topi
 - Adding a file or folder means updating the repo map above.
 
 ## Who
-- **M. Abulkalam Asif.** Full-stack: MERN, Next.js, Firebase, React Native.
+- **M. Abulkalam Asif** (nickname "Moon"). Full-stack: MERN, Next.js, Firebase, React Native.
 - **Databases:** strong SQL theory (Oracle, PL/SQL) from university, rusty in practice. Mostly NoSQL since, plus one recent PostgreSQL + TypeORM project (BACKLOG B-016).
 - **Dev style:** uses AI heavily for code generation; strong architecture grasp; manual coding needs refreshing. Has built and is refining a custom Claude Code workflow (`workflow/`).
 - **Now:** Associate Software Engineer at Innovexle since 2026-02-02 (`work/innovexle/overview.md`).
