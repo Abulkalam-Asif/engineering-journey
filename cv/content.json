@@ -1,0 +1,132 @@
+{
+  "_note": "The pool of CV facts. Every bullet lives here once, with an ID. Variants in cv/variants/ pick and order them. **text** renders bold. Content below is the current MERN CV copied as it stands on 2026-11-13; open issues are in BACKLOG (B-003, B-019, B-007).",
+
+  "profile": {
+    "name": "M. ABULKALAM ASIF",
+    "email": "abulkalamasif1129@gmail.com",
+    "phone": "+923207303810",
+    "location": "Lahore, Pakistan",
+    "linkedin": "linkedin.com/in/abulkalam-asif",
+    "github": "github.com/abulkalam-asif"
+  },
+
+  "skills": [
+    { "id": "technologies", "label": "Technologies", "items": ["React.js", "TypeScript", "Node.js", "Next.js", "Express.js", "React Native", "GraphQL", "Tailwind CSS", "Redux Toolkit"] },
+    { "id": "databases", "label": "Databases", "items": ["MongoDB", "Firebase", "PostgreSQL"] },
+    { "id": "code-quality", "label": "Code quality", "items": ["E2E Testing (Playwright)", "Unit and Integration Testing (Jest)", "Version Control (Git)", "API Testing (Postman, Thunder Client)"] },
+    { "id": "ai-automation", "label": "AI & Automation", "items": ["Playwright", "Selenium", "n8n", "Retell AI"] },
+    { "id": "cloud", "label": "Cloud", "items": ["AWS EC2", "Azure Functions", "Firebase", "Vercel", "Cloudinary", "Netlify", "Heroku"] },
+    { "id": "ai-tools", "label": "AI Tools", "items": ["Claude Code", "GitHub Copilot"] }
+  ],
+
+  "experience": [
+    {
+      "id": "innovexle",
+      "role": "Associate Software Engineer",
+      "org": "Innovexle",
+      "dates": "02/2026 – Present",
+      "location": "Lahore",
+      "tagline": "B2B and B2C marketplaces in European and US markets • React.js, Next.js, Express.js, MongoDB, Vercel, AWS EC2",
+      "bullets": [
+        {
+          "id": "innovexle-team",
+          "text": "Worked with a team of senior engineers to develop and maintain production **B2B and B2C marketplaces** serving European and US markets.",
+          "children": [
+            { "id": "innovexle-support", "text": "Developed and enhanced the **Customer Support** module across both platforms" },
+            { "id": "innovexle-security", "text": "Implemented **security fixes** based on recommendations from cybersecurity and penetration testing teams." },
+            { "id": "innovexle-promo", "text": "Developed the **Promo Codes & Discounts** module in compliance with EU pricing regulations." },
+            { "id": "innovexle-pricing", "text": "Updated the pricing system from **global pricing** to **market-specific pricing**." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "softbuses",
+      "role": "Associate Software Engineer",
+      "org": "SoftBuses",
+      "dates": "07/2024 – 01/2026",
+      "location": "Lahore, Pakistan",
+      "projectsLine": "City Online Mart, By-Secret, SoftBuses, Visiblepaths, Immersalynx, Shoperz",
+      "projects": [
+        {
+          "id": "city-online-mart",
+          "title": "City Online Mart",
+          "stack": "Next.js, React Native, Firebase",
+          "bullets": [
+            { "id": "com-app", "text": "Built the **React Native (Expo)** ecommerce mobile app, implementing all core MVP features including **OTP-based authentication**, the home screen, product catalog, categories, product details, cart, checkout, and user settings." },
+            { "id": "com-admin", "text": "Developed the **Next.js admin panel**, including **Firebase Authentication**, and modules for products, categories, batches, customers, and order management." },
+            { "id": "com-firebase", "text": "Implemented **Firebase Firestore, Cloud Functions, and Storage** to support authentication, business logic, real-time data handling, and file management across the mobile app and admin dashboard." }
+          ]
+        },
+        {
+          "id": "by-secret",
+          "title": "By-Secret",
+          "stack": "React.js, Node.js, Express.js, MongoDB, GraphQL",
+          "bullets": [
+            { "id": "bs-dashboards", "text": "Contributed to the **admin and advertiser dashboards** for an ad-campaign management platform." },
+            { "id": "bs-auth", "text": "Implemented **authentication, authorization, and email verification** using JWTs." },
+            { "id": "bs-advertiser", "text": "Built **advertiser features,** including campaign creation, budget allocation, duration settings, and business profile management." },
+            { "id": "bs-admin", "text": "Developed **admin-side tools** for managing advertisers, admins, RBAC, campaign approvals, and platform settings." },
+            { "id": "bs-deploy", "text": "**Deployed** the frontend, backend, and MongoDB on an **Ubuntu VM**." }
+          ]
+        },
+        {
+          "id": "softbuses-site",
+          "title": "SoftBuses",
+          "stack": "React.js, Framer Motion, AnimeJS",
+          "bullets": [
+            { "id": "sbs-site", "text": "Built the **company website** with smooth animations and transitions." },
+            { "id": "sbs-perf", "text": "Improved **responsiveness and performance** using React and animation libraries." }
+          ]
+        },
+        {
+          "id": "visiblepaths",
+          "title": "VisiblePaths",
+          "stack": "React.js, Node.js, Express.js, MongoDB",
+          "bullets": [
+            { "id": "vp-fullstack", "text": "Contributed as a **full-stack developer** to a car dealership and auto-financing platform." },
+            { "id": "vp-admin", "text": "Built **admin-side features,** including blog upload/management tools and **leads management** through contact-form submissions in the admin dashboard." }
+          ]
+        },
+        {
+          "id": "immersalynx",
+          "title": "Immersalynx",
+          "stack": "React.js, GSAP",
+          "bullets": [
+            { "id": "im-site", "text": "Built a **portfolio website** for a startup to showcase their services, expertise, and projects." },
+            { "id": "im-anim", "text": "Implemented **smooth animations and transitions** using GSAP for a modern, interactive user experience." }
+          ]
+        },
+        {
+          "id": "shoperz",
+          "title": "Shoperz",
+          "stack": "React.js",
+          "bullets": [
+            { "id": "sh-front", "text": "Built the **frontend for an e-commerce store**, including the homepage, product listings, and grid views." },
+            { "id": "sh-filters", "text": "Implemented **product filters and the product details page** for a smooth browsing and shopping experience." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freelance",
+      "role": "Full Stack Developer",
+      "org": "Upwork | Fiverr",
+      "dates": "08/2023 – Present",
+      "location": "",
+      "bullets": [
+        { "id": "fl-projects", "text": "Completed **20+ projects** across full-stack web development, web scraping, automation and workflow-based tools." },
+        { "id": "fl-clients", "text": "Worked with clients on **multiple freelancing platforms** to deliver reliable, production-ready solutions based on their requirements." }
+      ]
+    }
+  ],
+
+  "aiSection": {
+    "_note": "Optional 'AI-Assisted Development' section. Deliberately empty: nothing goes in until the user has explained the workflow (BACKLOG B-008) and approved each claim. Planned shape: versions keyed by name (for example 'light' and 'full'), each {heading, intro, bullets:[{id,text}]}. A variant opts in with \"ai\": \"<version>\" and puts \"ai\" in its \"sections\".",
+    "versions": {}
+  },
+
+  "education": [
+    { "id": "pucit", "degree": "Bachelor of Science: Information Technology", "school": "PUCIT", "location": "Lahore, Pakistan" }
+  ]
+}
