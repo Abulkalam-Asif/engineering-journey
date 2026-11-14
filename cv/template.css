@@ -1,0 +1,78 @@
+/* One-column, ATS-friendly CV layout. A4. Real text. Icons are inline SVG shapes
+   (no text inside them), so a bot reading the PDF never sees them. */
+@page { size: A4; margin: 12mm 14mm; }
+
+:root {
+  --ink: #1b1f24;
+  --accent: #2f5b85;
+  --band: #eef2f6;
+  --muted: #4a5560;
+}
+/* Themes: set "theme" in a variant file. Default is the blue above. */
+body.theme-teal { --accent: #1f6f6b; --band: #e8f3f2; }
+body.theme-slate { --accent: #3b4252; --band: #eceff4; }
+body.theme-mono { --accent: #111111; --band: #eeeeee; --muted: #444444; }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.38;
+  color: var(--ink);
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* icons */
+.ico { width: 1em; height: 1em; flex: none; stroke: currentColor; }
+
+/* header */
+h1 { margin: 0; font-size: 21pt; letter-spacing: 0.02em; color: var(--accent); }
+.title { margin: 2px 0 7px; font-size: 12pt; color: var(--accent); }
+.contact { display: flex; flex-wrap: wrap; gap: 3px 18px; margin: 0 0 3px; color: var(--muted); font-size: 9.5pt; }
+.contact span { display: inline-flex; align-items: center; gap: 5px; }
+.contact .ico { color: var(--accent); }
+.contact + .contact { margin-bottom: 6px; }
+
+/* section headings */
+h2 {
+  display: flex; align-items: center; justify-content: center; gap: 7px;
+  margin: 12px 0 7px; padding: 4px 0;
+  background: var(--band); color: var(--accent);
+  font-size: 10.5pt; letter-spacing: 0.08em; text-transform: uppercase;
+  break-after: avoid;
+}
+h2 .ico { width: 1.15em; height: 1.15em; }
+
+p { margin: 0; }
+
+/* skills: label column + items, so the eye can scan the left edge */
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; }
+.skills .label { font-weight: 700; color: var(--accent); }
+
+/* experience */
+.row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.row .right { white-space: nowrap; color: var(--muted); }
+.job { margin-bottom: 9px; }
+.job-head { break-after: avoid; }
+.org { font-weight: 700; font-size: 10.8pt; }
+.role { font-style: italic; }
+.tagline, .projects-line { margin: 2px 0 3px; }
+.tagline { font-weight: 600; }
+
+.project { margin-top: 6px; }
+.project h3 { margin: 0; font-size: 10pt; break-after: avoid; }
+.project h3 .stack { font-weight: 400; color: var(--muted); }
+
+ul { margin: 2px 0 0; padding-left: 16px; }
+li { margin: 1.5px 0; break-inside: avoid; }
+li::marker { color: var(--accent); }
+li ul { padding-left: 14px; }
+
+.edu .degree { font-weight: 700; }
+.edu .school { font-style: italic; }
