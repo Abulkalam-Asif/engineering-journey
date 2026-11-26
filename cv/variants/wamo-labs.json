@@ -1,0 +1,50 @@
+{
+  "_note": "WAMO Labs variant (referral through Hasnain Shehzad), built 2026-11-26 from the mern variant: Software Engineer as the target role in the header line only (job titles stay factual), backend and databases first in Skills, and the lighter Development Workflow section. See job-search/wamo-labs.md.",
+  "title": "Software Engineer | Node.js • React • Next.js • PostgreSQL",
+  "theme": "blue",
+  "summary": "Full-Stack Engineer with 2+ years of professional experience building web and mobile apps with **React**, **Next.js**, **Node.js** and **React Native**, including live European and US marketplaces and a multi-city grocery platform.",
+  "sections": [
+    "summary",
+    "skills",
+    "experience",
+    "ai",
+    "education"
+  ],
+  "ai": "lighter",
+  "skills": [
+    "languages",
+    "backend",
+    "databases",
+    "frontend",
+    "testing-tools",
+    "automation",
+    "cloud",
+    "ai-tools"
+  ],
+  "experience": [
+    {
+      "id": "innovexle"
+    },
+    {
+      "id": "softbuses",
+      "projects": [
+        "city-online-mart",
+        "by-secret",
+        "visiblepaths",
+        "softbuses-site"
+      ],
+      "projectsLine": ""
+    },
+    {
+      "id": "freelance",
+      "bullets": [
+        "fl-projects",
+        "fl-scraping",
+        "fl-n8n"
+      ]
+    }
+  ],
+  "education": [
+    "pucit"
+  ]
+}

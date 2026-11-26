@@ -110,6 +110,16 @@ Eight groups, about 30 items, each backed by a project or by the user's statemen
 ## ExactTek (2026-11-26)
 ExactTek (exacttek.com) is a live marketplace built for the US market on the B2C codebase. It is merged into the Exact Solution project, not a separate project (user's call, no new lines): the project title lists exacttek.com, and the intro says "including ExactTek, built for the US market, where I built the seller KYC flow and moved its data into the new production database". Sources: the user's statement that the KYC flow is new work after 2026-11-11 (the daily report ends 2026-11-11, so those entries are not in it yet: add them to `work/innovexle/daily-report.md`); the report's 2026-10-15 entries for the data move (a mongosh copy script with a dry-run mode, 141 collections, matching counts and indexes, plus a mixed-content API URL fix on exacttek.com). Interview prep for KYC: the B2C KYC flow in the report (4-section form, generated PDF the seller signs, critical-field changes force a re-sign, PDF safety scan on uploads, admin approvals with dates and an audit log) shows how the flow works; be ready to say what is specific to the US version.
 
+## WAMO Labs variant (2026-11-26, draft, not sent)
+File `cv/variants/wamo-labs.json`, built from `mern`. The user did not want the AI section dropped for WAMO, only lighter, so it uses the `lighter` version (intro plus two bullets).
+| Topic | Decision | Notes |
+|---|---|---|
+| Header line | "Software Engineer \| Node.js • React • Next.js • PostgreSQL" | The target role goes in the header line only. Job titles stay "Associate Software Engineer". |
+| Skills order | Languages, Backend, Databases, Frontend, Testing & tools, Automation, Cloud & deployment, AI Tools | WAMO's likely stack is Node/Express, Next.js, React, PostgreSQL. |
+| AI section | `lighter`: "Structured how I use AI coding tools so the work stays planned, reviewed and tested", context files, and plan-review-phases-testing. | Dropped from the `light` version: "custom Claude Code workflows", "significantly improved speed", worktrees and custom skills. Hasnain advised not to look over-dependent; he uses Claude Code, so the Skills line stays. |
+| Everything else | Same as `mern` (summary, projects, freelance, education). | No new claims. |
+| Gap | "Some AWS services" is not on the CV (EC2 was dropped from Skills). | Prepare an honest answer about what the user knows. |
+
 ## Innovexle bullets (2026-11-24, draft, awaiting review)
 Rules from the user: bullets state the functionality at a high level plus its impact on the live platform; each bullet carries a few **keywords** that become the interview-prep list; verbs match the user's real part ("Built" only for from-scratch work, otherwise "Extended", "Implemented", "Integrated"). Impacts come from the daily report or are mild, sensible inferences.
 
