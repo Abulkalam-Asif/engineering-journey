@@ -56,3 +56,8 @@ Proposed, not yet decided:
 
 ## Still unknown
 - The interview date, and the technical assessment format (take-home, live coding, or quiz). Ask Hasnain when the CV goes in.
+
+## Update 2026-11-26: the CV and the AI section
+- The `mern` CV (commit `dd64d3a`) went to U Devs and to Muzaffar. **Hasnain has not received a CV yet.**
+- That CV has a "Development Workflow" section (custom Claude Code workflows). Hasnain's advice (above) was not to look over-dependent on AI. Open question: send him the same CV, or a `wamo-labs` variant without the section (level 0). Claude's suggestion: a variant without the section, "Software Engineer" in the header line, Skills ordered for Node/Express, Next.js, React and PostgreSQL, and the workflow kept as an interview answer. Decision is the user's. **Decided 2026-11-26:** keep a lighter section (not drop it). Variant `cv/variants/wamo-labs.json` is built and waits for the user's review; nothing is sent to Hasnain yet. **Done 2026-11-26:** the user sent Hasnain the same CV as U Devs (`mern`, commit `dd64d3a`). The `wamo-labs` variant (lighter section) is ready if he asks for it; archive it in `submitted-cvs/` when it is sent.
+
