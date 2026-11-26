@@ -1,6 +1,6 @@
 # engineering-journey
 
-Last updated: 2026-11-12 (created 2026-09-20). Local git repo since 2026-11-12, not pushed yet (BACKLOG B-011).
+Last updated: 2026-11-12 (created 2026-09-20). Git repo since 2026-11-12; pushed to a private GitHub repo (`Abulkalam-Asif/engineering-journey`) by 2026-11-26 (BACKLOG B-011, B-022).
 
 ## Purpose
 1. A permanent, private record of an engineering career over several years: CVs, work evidence, interview preparation, learning notes and the Claude Code workflow used to build it all.
