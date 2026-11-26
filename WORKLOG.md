@@ -6,6 +6,48 @@ Entry format: what was done, files changed, decisions made (and why), next step.
 
 ---
 
+## 2026-11-25: SoftBuses projects narrowed
+- `mern` variant now shows City Online Mart, By-Secret, VisiblePaths and SoftBuses under the SoftBuses entry (Immersalynx and Shoperz dropped from this variant only). `cv/build.mjs` lets a variant set `projectsLine`. Still 2 pages, with room on page 2. Next: the user shares the City Online Mart codebase and we rewrite its bullets. Nothing committed.
+- **2026-11-25 (later):** City Online Mart stays under SoftBuses (user: it was the services company's project, which closed, and the user carried it alone). Its 3 old bullets are replaced by a main bullet with 7 children (multi-city, catalogue and orders, offers, refunds, alerts, OTP login and roles, audit log and Jest tests), no "live" wording. `cv/decisions.md` has the keywords table and the interview answer. Still 2 pages. Nothing committed.
+- **2026-11-25 (feedback applied):** COM bullets trimmed to what and why, not how: no expiry-date wording, no coupon-transaction detail, no "closed browser" phrase, no OTP on/off switch. Notifications bullet names the three kinds and the Meta WhatsApp Cloud API; the tests bullet says Jest integration tests for all admin services. Stack line now includes Jest. Still 2 pages.
+- **2026-11-26:** By-Secret rewritten (main bullet plus 4, "Built", Stripe one light mention, Ubuntu VM one plain phrase), SoftBuses site cut to one bullet, VisiblePaths unchanged. Still 2 pages, room on page 2. EC2: the VM's provider is unknown, so it does not back "AWS EC2" in Skills; the user says they only know EC2 in general. Skills audit is next. Nothing committed.
+- **2026-11-26 (later):** added NestJS, TypeORM and Firebase Rules Unit Testing to Skills; the City Online Mart tests bullet now names Firebase unit testing. Prep for NestJS and TypeORM is open (B-028, B-030).
+- **2026-11-26 (skills):** Skills section regrouped into 8 groups (about 30 items) in `content.json` and the `mern` variant. Added JavaScript, SQL, REST APIs, Socket.IO, TanStack Query; Playwright reworded as scraping and automation; dropped Selenium, Retell AI, Thunder Client, AWS EC2. B-003 and B-019 are done; follow-ups in B-030. Still 2 pages. Nothing committed.
+- **2026-11-26 (final fixes):** new summary, Exact Solution intro line (build.mjs and template.css support a project `intro`), Stripe FX Quotes named in the pricing bullet, freelance now has Playwright scraping and n8n bullets (no site names; n8n worded "Set up" because the two shared workflow files look like public templates). Both files hold live API keys in plain text: the user should rotate them. Still 2 pages. Nothing committed.
+- City Online Mart read (`D:\city-online-mart`: CLAUDE.md, ARCHITECTURE.md, WORKLOG.md, business-rules, git logs). Findings: app commits from 2025-09-15 are the user's (the "SoftwareInvictus" identity uses the user's email; 13 commits by Haris Naeem, 2025-09 to 2025-11); admin repo starts 2025-12-10, all the user's; heavy work continues through 2026-11 (99 admin commits in 2026-10). So most of the project is dated after SoftBuses, and the CV puts it under SoftBuses (to 01/2026). Waiting for the user: what the arrangement is and where it should sit. Nothing is released to customers (MVP, one city), so never say "live". The old bullet "OTP-based authentication" is not safe (OTP is switchable and the 2026-11-11 security review found a sign-in blocker); reword to "phone-number login with an admin-controlled OTP switch". Draft bullets were sent in chat, not yet in `content.json`.
+
+## 2026-11-24: Innovexle bullets written
+- Replaced the 4 old child bullets with 7 in `cv/content.json` (support, promo, Omnibus, pricing, zones, AI catalogue, security) from the user's feedback: functionality, impact, keywords. `cv/decisions.md` has the keyword and real-part table. MERN CV still 2 pages (after merging chat into support). Nothing committed.
+- Innovexle now holds two projects as indented headings: "Exact Solution Marketplaces | exactsolution.com, b2b.exactsolution.com" and "Fleet Command Center | gonzocar.com" (the standalone Fleet entry is gone, also from the `mern` variant). Each project has one main bullet with sub-bullets.
+- Promo bullet now ends with the Black Friday sale run on the engine (2026-11-01 to 2026-11-28, per the user). The user removed EC2 from the Innovexle tagline (DevOps manages hosting); Vercel kept, see `cv/decisions.md`.
+- `cv/template.css`: a bullet with children may now split across pages, and project headings are indented under the company. Still 2 pages.
+- Flagged: exchange-rate source (ECB per the report, Stripe FX per the user's memory); Stripe payments left out.
+
+## 2026-11-23: Fleet wording fixed, Innovexle bullets drafted
+- Fleet bullets corrected: one role (the admin, no "staff"); Quo is an inbox the admin reads and replies in, not "two-way texting"; payment reminders left off the CV (off by default). `cv/content.json`, `cv/decisions.md`, `work/fleet-platform/overview.md`.
+- Innovexle (B-007): proposed 8 bullet drafts from `work-summary.md`. User's first feedback: Customer Support was improved and extended, not built from scratch; merging the seller score into it is fine. Rest of the feedback is due on 2026-11-24. Nothing from this is written into `cv/content.json` yet. Nothing committed.
+
+## 2026-11-19: Fleet entry reworded, two modules added
+
+- Read the last commits and PRs of both gonzo-car repos (Module 3 check-in/out, D102 to D115; driver data card and licence read, D116).
+- Applied your wording points: plain features and impact, dropped integer cents, Chicago time, DKIM and the test and migration counts. Added bullets for check-in/out photos (21 shots) and AI licence reading. Still 2 pages.
+- 2026-11-21: removed the photo count from the check-in/out bullet (functions and results only). You confirmed you were paid (not stated on the CV) and the licence read is live on staging. Prep notes come after the CV is final.
+- `work/fleet-platform/overview.md` now lists the modules and sizes. Nothing committed.
+- Next: your review of the 7 bullets, then the skills audit.
+
+---
+
+## 2026-11-15: Fleet platform project added to the CV
+
+- Read the gonzo-car workspace (CLAUDE.md, architecture, worklog, client scope) and counted the repos. Added the `fleet-platform` project (6 bullets) to `cv/content.json` (now a project under Innovexle). Built: still 2 pages.
+- Recorded in `cv/decisions.md`.
+- Left out on purpose: "in production" (it is on staging), vehicle management, client and driver names, money figures.
+- Renamed the entry "Fleet Command Center | gonzocar.com" at your request, then dropped the "(client project)" label.
+- Added `work/fleet-platform/overview.md`. Not committed.
+- Next: your review of the bullets, then the skills audit (NestJS and TypeORM are not in Skills yet).
+
+---
+
 ## 2026-11-13: Two CV variants reviewed
 
 **Done**

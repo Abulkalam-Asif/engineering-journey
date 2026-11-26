@@ -26,6 +26,7 @@ work/<employer>/          one folder per employer
   overview.md             role, products, context
   daily-report.md         raw daily reports (source of truth, never edited)
   work-summary.md         themed digest of the reports
+  fleet-platform/         the second Innovexle project: facts, size, CV rules
 job-search/               timeline, compensation, applications
 workflow/                 the Claude Code workflow, written up
 ```
