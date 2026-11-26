@@ -7,6 +7,7 @@ Entry format: what was done, files changed, decisions made (and why), next step.
 ---
 
 ## 2026-11-26: Softonoma submitted
+- **Buggcy (submitted):** the user submitted the careers-page form on 2026-11-26 with the same `mern` CV (reference APP-9333514A; skills field and cover note corrected first; salary range 170,000-190,000). Added `job-search/buggcy.md` (post, fit table, form entries, claims), a tracker row and backlog B-035; follow-up 2026-12-03. Not committed.
 - The user submitted the Softonoma form with the same `mern` CV (`dd64d3a`). Expected salary 180,000 (Cogent got 170,000), notice 15 days, current 130,000. Pages recorded in `job-search/softonoma.md`; the tracker has a new "Salary told" column and rule 6. Follow-up 2026-12-03 (B-034). Decision: the CV's Development Workflow section stays as it is; depth goes in the form answer and the interview. Next: English practice, then the next applications.
 
 ## 2026-11-25: SoftBuses projects narrowed
