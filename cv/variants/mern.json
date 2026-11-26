@@ -2,13 +2,13 @@
   "_note": "A variant chooses and orders items from content.json. Leave 'bullets' or 'projects' out of an experience entry to include all of them; list IDs to pick and order. 'ai' is not used here: add \"ai\": \"<version>\" and put \"ai\" in 'sections' to include the AI section (BACKLOG B-008).",
   "title": "Full Stack Developer | MERN • Next.js • Firebase • React Native",
   "theme": "blue",
-  "summary": "Full-Stack Engineer with 2+ years of professional experience architecting web and mobile applications across **MERN**, **Next.js**, and **React Native** and related technologies.",
+  "summary": "Full-Stack Engineer with 2+ years of professional experience building web and mobile apps with **React**, **Next.js**, **Node.js** and **React Native**, including live European and US marketplaces and a multi-city grocery platform.",
   "sections": ["summary", "skills", "experience", "education"],
-  "skills": ["technologies", "databases", "code-quality", "ai-automation", "cloud", "ai-tools"],
+  "skills": ["languages", "frontend", "backend", "databases", "testing-tools", "automation", "cloud", "ai-tools"],
   "experience": [
     { "id": "innovexle" },
-    { "id": "softbuses" },
-    { "id": "freelance" }
+    { "id": "softbuses", "projects": ["city-online-mart", "by-secret", "visiblepaths", "softbuses-site"], "projectsLine": "City Online Mart, By-Secret, VisiblePaths, SoftBuses" },
+    { "id": "freelance", "bullets": ["fl-projects", "fl-scraping", "fl-n8n"] }
   ],
   "education": ["pucit"]
 }

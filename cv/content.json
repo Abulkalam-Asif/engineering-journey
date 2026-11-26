@@ -2,7 +2,7 @@
   "_note": "The pool of CV facts. Every bullet lives here once, with an ID. Variants in cv/variants/ pick and order them. **text** renders bold. Content below is the current MERN CV copied as it stands on 2026-11-13; open issues are in BACKLOG (B-003, B-019, B-007).",
 
   "profile": {
-    "name": "M. ABULKALAM ASIF",
+    "name": "MUHAMMAD ABULKALAM ASIF",
     "email": "abulkalamasif1129@gmail.com",
     "phone": "+923207303810",
     "location": "Lahore, Pakistan",
@@ -11,11 +11,13 @@
   },
 
   "skills": [
-    { "id": "technologies", "label": "Technologies", "items": ["React.js", "TypeScript", "Node.js", "Next.js", "Express.js", "React Native", "GraphQL", "Tailwind CSS", "Redux Toolkit"] },
-    { "id": "databases", "label": "Databases", "items": ["MongoDB", "Firebase", "PostgreSQL"] },
-    { "id": "code-quality", "label": "Code quality", "items": ["E2E Testing (Playwright)", "Unit and Integration Testing (Jest)", "Version Control (Git)", "API Testing (Postman, Thunder Client)"] },
-    { "id": "ai-automation", "label": "AI & Automation", "items": ["Playwright", "Selenium", "n8n", "Retell AI"] },
-    { "id": "cloud", "label": "Cloud", "items": ["AWS EC2", "Azure Functions", "Firebase", "Vercel", "Cloudinary", "Netlify", "Heroku"] },
+    { "id": "languages", "label": "Languages", "items": ["JavaScript", "TypeScript", "SQL"] },
+    { "id": "frontend", "label": "Frontend", "items": ["React.js", "Next.js", "React Native (Expo)", "Redux Toolkit", "TanStack Query", "Tailwind CSS"] },
+    { "id": "backend", "label": "Backend", "items": ["Node.js", "Express.js", "NestJS", "GraphQL", "REST APIs", "Socket.IO"] },
+    { "id": "databases", "label": "Databases", "items": ["MongoDB", "PostgreSQL", "TypeORM", "Firebase Firestore"] },
+    { "id": "testing-tools", "label": "Testing & tools", "items": ["Jest", "Firebase Rules Unit Testing", "Postman", "Git"] },
+    { "id": "automation", "label": "Automation", "items": ["Playwright (web scraping and automation)", "n8n"] },
+    { "id": "cloud", "label": "Cloud & deployment", "items": ["Firebase (Auth, Cloud Functions)", "Azure Functions", "Vercel", "Netlify", "Heroku", "Cloudinary"] },
     { "id": "ai-tools", "label": "AI Tools", "items": ["Claude Code", "GitHub Copilot"] }
   ],
 
@@ -26,16 +28,40 @@
       "org": "Innovexle",
       "dates": "02/2026 – Present",
       "location": "Lahore",
-      "tagline": "B2B and B2C marketplaces in European and US markets • React.js, Next.js, Express.js, MongoDB, Vercel, AWS EC2",
-      "bullets": [
+      "projects": [
         {
-          "id": "innovexle-team",
-          "text": "Worked with a team of senior engineers to develop and maintain production **B2B and B2C marketplaces** serving European and US markets.",
-          "children": [
-            { "id": "innovexle-support", "text": "Developed and enhanced the **Customer Support** module across both platforms" },
-            { "id": "innovexle-security", "text": "Implemented **security fixes** based on recommendations from cybersecurity and penetration testing teams." },
-            { "id": "innovexle-promo", "text": "Developed the **Promo Codes & Discounts** module in compliance with EU pricing regulations." },
-            { "id": "innovexle-pricing", "text": "Updated the pricing system from **global pricing** to **market-specific pricing**." }
+          "id": "exact-solution",
+          "title": "Exact Solution Marketplaces | exactsolution.com, b2b.exactsolution.com",
+          "stack": "React.js, Next.js, Express.js, MongoDB, Vercel",
+          "intro": "Worked with a team of senior engineers to develop and maintain the live **Exact Solution** refurbished-electronics marketplaces, serving European and US markets.",
+          "bullets": [
+            { "id": "innovexle-support", "text": "Extended the **Customer Support** module on both platforms: made chat **real-time** (**Socket.IO**), and added **ticket escalation**, response deadlines (**SLAs**) with automatic alerts and a **seller performance score** that feeds buy-box ranking, so no request goes unnoticed." },
+            { "id": "innovexle-promo", "text": "Built the **Promo Codes and Discounts** modules from scratch: vendors and admins discount products or categories, and admins create public, personalised and free-delivery **promo codes**. The engine ran the platform's month-long **Black Friday sale** in November 2026." },
+            { "id": "innovexle-omnibus", "text": "Made discounts follow the EU **Omnibus rule**: the crossed-out price is the lowest of the last 30 days, backed by a stored **price history**, keeping both marketplaces compliant." },
+            { "id": "innovexle-pricing", "text": "Replaced the global price with **market-specific pricing** (PLN, USD, EUR): sellers enter one price and daily exchange rates from the **Stripe FX Quotes API** convert it, so listing is quicker." },
+            { "id": "innovexle-zones", "text": "Implemented **warehouse-based shipping zones**: products sell only where a seller has a zone backed by a warehouse, and deleting a warehouse deactivates the zones and products that depended on it." },
+            { "id": "innovexle-ai", "text": "Integrated an **AI catalogue service** through our backend: a product description fills the catalogue form, and admins can **bulk upload an Excel file in any layout**, cutting manual data entry." },
+            { "id": "innovexle-security", "text": "Fixed **penetration-test findings** on both platforms, including **XSS**, **brute-force login** (rate limiting, MFA, reCAPTCHA), session handling, unsafe uploads and over-exposed API responses." }
+          ]
+        },
+        {
+          "id": "fleet-platform",
+          "_note": "Second Innovexle project (user, 2026-11-24). Source: C:/Users/DELL/Desktop/gonzo-car (docs in car-rental-backend-nestjs/docs; MODULE3_SPEC.md for check-in/out). Wording approved by the user 2026-11-19: features and impact, no counts (migrations, tests), no implementation details (integer cents, Chicago time, DKIM) on the CV; keep those for interview answers. Still on staging, so never say 'in production'. Vehicles are only a dropdown in contracts, so never say 'vehicle management'. Payment reminders are built but switched off by default.",
+          "title": "Fleet Command Center | gonzocar.com",
+          "stack": "React, Vite, NestJS, PostgreSQL, TypeORM",
+          "bullets": [
+            {
+              "id": "fleet-scope",
+              "text": "Built the **admin web app and API** for GonzoCar, a US car-rental company, to review driver applications from the gonzocar.com form, onboard drivers, track payments and manage contracts.",
+              "children": [
+                { "id": "fleet-payments", "text": "Automated **payment tracking**: the system reads Zelle, Cash App, Venmo, Stripe and Chime payment emails and uses AI to match each to the right driver, with unclear cases sent to an admin review queue." },
+                { "id": "fleet-ledger", "text": "Built a **ledger for every driver** with charges, payments, a running balance and full history. The admin can correct an entry, and every change is logged." },
+                { "id": "fleet-contracts", "text": "Integrated **e-signature (firma.dev)**: the admin sends a contract from the app, the signed copy is saved to the driver's file automatically, and rent billing starts from it." },
+                { "id": "fleet-inspections", "text": "Built **vehicle check-in and check-out inspections**: the admin sends the driver a one-time link, the driver uploads guided photos from their phone with no app or login, and the admin compares check-out with check-in and charges new damage to the driver's ledger." },
+                { "id": "fleet-licence", "text": "Added **AI reading of driver's licences** that fills in contract details and shows every licence field as copyable text." },
+                { "id": "fleet-comms", "text": "Integrated **Quo** so the admin can read and reply to applicant and driver messages, and added a **dashboard** for payments due, late payments and collections." }
+              ]
+            }
           ]
         }
       ]
@@ -51,23 +77,38 @@
         {
           "id": "city-online-mart",
           "title": "City Online Mart",
-          "stack": "Next.js, React Native, Firebase",
+          "stack": "React Native, Next.js, Firebase, TypeScript, Jest",
           "bullets": [
-            { "id": "com-app", "text": "Built the **React Native (Expo)** ecommerce mobile app, implementing all core MVP features including **OTP-based authentication**, the home screen, product catalog, categories, product details, cart, checkout, and user settings." },
-            { "id": "com-admin", "text": "Developed the **Next.js admin panel**, including **Firebase Authentication**, and modules for products, categories, batches, customers, and order management." },
-            { "id": "com-firebase", "text": "Implemented **Firebase Firestore, Cloud Functions, and Storage** to support authentication, business logic, real-time data handling, and file management across the mobile app and admin dashboard." }
+            {
+              "id": "com-main",
+              "text": "Built the **City Online Mart** grocery e-commerce platform end to end: a **React Native (Expo)** customer app, a **Next.js admin portal** and **Firebase Cloud Functions**.",
+              "children": [
+                { "id": "com-multicity", "text": "Designed a **multi-city architecture**: a central hub lists the cities and each city runs on its own **Firebase project**, so any number of cities can be added with fully separate data." },
+                { "id": "com-orders", "text": "Built **catalogue and order management**: products, **stock batches** with scheduled **Cloud Functions** that expire and archive them, delivery slots, delivery areas and orders from creation to delivery." },
+                { "id": "com-offers", "text": "Built **discounts, free-delivery offers, coupons and a referral programme**, for the shop's promotions." },
+                { "id": "com-refunds", "text": "Built **refunds**: partial and full, with coupon recovery, delivery-fee charges, extra charges and receipts, restricted to Super Admins." },
+                { "id": "com-alerts", "text": "Added **notifications**: **push** in the mobile app, **WhatsApp order confirmations** through the **Meta WhatsApp Cloud API**, and **alerts for admins** on new orders and payments." },
+                { "id": "com-auth", "text": "Implemented **OTP-based phone login** with **Firebase Authentication**, and **role-based access** for customers, admins and super-admins using **custom claims** and **Firestore security rules**." },
+                { "id": "com-quality", "text": "Added an **audit log** of admin actions and **Jest integration tests** with **Firebase unit testing** on the emulator for all admin services." }
+              ]
+            }
           ]
         },
         {
           "id": "by-secret",
           "title": "By-Secret",
-          "stack": "React.js, Node.js, Express.js, MongoDB, GraphQL",
+          "stack": "React.js, Node.js, Express.js, MongoDB, GraphQL, TypeScript",
           "bullets": [
-            { "id": "bs-dashboards", "text": "Contributed to the **admin and advertiser dashboards** for an ad-campaign management platform." },
-            { "id": "bs-auth", "text": "Implemented **authentication, authorization, and email verification** using JWTs." },
-            { "id": "bs-advertiser", "text": "Built **advertiser features,** including campaign creation, budget allocation, duration settings, and business profile management." },
-            { "id": "bs-admin", "text": "Developed **admin-side tools** for managing advertisers, admins, RBAC, campaign approvals, and platform settings." },
-            { "id": "bs-deploy", "text": "**Deployed** the frontend, backend, and MongoDB on an **Ubuntu VM**." }
+            {
+              "id": "bs-main",
+              "text": "Built the full-stack **ad-campaign management** platform with advertiser and admin dashboards, using **React**, **Express** and **GraphQL**.",
+              "children": [
+                { "id": "bs-advertiser", "text": "Advertisers create campaigns with a budget, duration and business profile, and pay through **Stripe**." },
+                { "id": "bs-admin", "text": "Admins approve campaigns and manage advertisers, admin roles (**RBAC**) and platform settings." },
+                { "id": "bs-auth", "text": "Implemented **JWT authentication**, authorization and email verification." },
+                { "id": "bs-deploy", "text": "Deployed the frontend, backend and database on an Ubuntu VM." }
+              ]
+            }
           ]
         },
         {
@@ -75,8 +116,7 @@
           "title": "SoftBuses",
           "stack": "React.js, Framer Motion, AnimeJS",
           "bullets": [
-            { "id": "sbs-site", "text": "Built the **company website** with smooth animations and transitions." },
-            { "id": "sbs-perf", "text": "Improved **responsiveness and performance** using React and animation libraries." }
+            { "id": "sbs-site", "text": "Built the **company website** with smooth animations and transitions." }
           ]
         },
         {
@@ -116,7 +156,9 @@
       "location": "",
       "bullets": [
         { "id": "fl-projects", "text": "Completed **20+ projects** across full-stack web development, web scraping, automation and workflow-based tools." },
-        { "id": "fl-clients", "text": "Worked with clients on **multiple freelancing platforms** to deliver reliable, production-ready solutions based on their requirements." }
+        { "id": "fl-scraping", "text": "Built **web scrapers** with **Playwright** that collect real-estate listings and business-registry data for clients." },
+        { "id": "fl-n8n", "text": "Set up **n8n** workflows that turn text into videos and audio with AI services and post them to social media." },
+        { "id": "fl-clients", "text": "Worked with clients on multiple freelancing platforms to deliver reliable, production-ready solutions based on their requirements." }
       ]
     }
   ],
