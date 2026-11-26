@@ -58,7 +58,7 @@
                 { "id": "fleet-ledger", "text": "Built a **ledger for every driver** with charges, payments, a running balance and full history. The admin can correct an entry, and every change is logged." },
                 { "id": "fleet-contracts", "text": "Integrated **e-signature (firma.dev)**: the admin sends a contract from the app, the signed copy is saved to the driver's file automatically, and rent billing starts from it." },
                 { "id": "fleet-inspections", "text": "Built **vehicle check-in and check-out inspections**: the admin sends the driver a one-time link, the driver uploads guided photos from their phone with no app or login, and the admin compares check-out with check-in and charges new damage to the driver's ledger." },
-                { "id": "fleet-licence", "text": "Added **AI reading of driver's licences** that fills in contract details and shows every licence field as copyable text." },
+                { "id": "fleet-licence", "text": "Added **AI reading of driver's licences** to fill in contract details and show licence fields as copyable text." },
                 { "id": "fleet-comms", "text": "Integrated **Quo** so the admin can read and reply to applicant and driver messages, and added a **dashboard** for payments due, late payments and collections." }
               ]
             }
@@ -89,7 +89,7 @@
                 { "id": "com-refunds", "text": "Built **refunds**: partial and full, with coupon recovery, delivery-fee charges, extra charges and receipts, restricted to Super Admins." },
                 { "id": "com-alerts", "text": "Added **notifications**: **push** in the mobile app, **WhatsApp order confirmations** through the **Meta WhatsApp Cloud API**, and **alerts for admins** on new orders and payments." },
                 { "id": "com-auth", "text": "Implemented **OTP-based phone login** with **Firebase Authentication**, and **role-based access** for customers, admins and super-admins using **custom claims** and **Firestore security rules**." },
-                { "id": "com-quality", "text": "Added an **audit log** of admin actions and **Jest integration tests** with **Firebase unit testing** on the emulator for all admin services." }
+                { "id": "com-quality", "text": "Added an **audit log** of admin actions and **Jest integration tests** with **Firebase unit testing** for all admin services." }
               ]
             }
           ]
@@ -101,7 +101,7 @@
           "bullets": [
             {
               "id": "bs-main",
-              "text": "Built the full-stack **ad-campaign management** platform with advertiser and admin dashboards, using **React**, **Express** and **GraphQL**.",
+              "text": "Built the **ad-campaign management** platform with advertiser and admin dashboards, using **React**, **Express** and **GraphQL**.",
               "children": [
                 { "id": "bs-advertiser", "text": "Advertisers create campaigns with a budget, duration and business profile, and pay through **Stripe**." },
                 { "id": "bs-admin", "text": "Admins approve campaigns and manage advertisers, admin roles (**RBAC**) and platform settings." },
@@ -164,8 +164,18 @@
   ],
 
   "aiSection": {
-    "_note": "Optional 'AI-Assisted Development' section. Deliberately empty: nothing goes in until the user has explained the workflow (BACKLOG B-008) and approved each claim. Planned shape: versions keyed by name (for example 'light' and 'full'), each {heading, intro, bullets:[{id,text}]}. A variant opts in with \"ai\": \"<version>\" and puts \"ai\" in its \"sections\".",
-    "versions": {}
+    "_note": "Optional 'AI-Assisted Development' section (BACKLOG B-008). A variant opts in with \"ai\": \"<version>\" and puts \"ai\" in its \"sections\". 'light' was written 2026-11-26 from the user's own description: experimental, own ideas, context files, worktrees, plan then review then phases then tests. No speed or usage numbers: none are measured. Not for WAMO Labs (level 0).",
+    "versions": {
+      "light": {
+        "heading": "AI-Assisted Development",
+        "intro": "Built and refined **custom Claude Code workflows** that significantly improved speed, efficiency and consistency.",
+        "bullets": [
+          { "id": "ai-context", "text": "Kept context in files (**BACKLOG.md, WORKLOG.md, ARCHITECTURE.md, CLAUDE.md** and a spec per module) so any session picks up where the last stopped, and wrote **custom skills** so repeated tasks need no long prompts." },
+          { "id": "ai-worktrees", "text": "Used **Git worktrees** for parallel development where features did not depend on each other." },
+          { "id": "ai-control", "text": "Kept control: **planned with the AI, critically reviewed each plan, built in phases**, and tested each phase with AI, then by hand." }
+        ]
+      }
+    }
   },
 
   "education": [

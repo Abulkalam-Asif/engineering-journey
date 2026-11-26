@@ -3,11 +3,12 @@
   "title": "Full Stack Developer | MERN • Next.js • Firebase • React Native",
   "theme": "blue",
   "summary": "Full-Stack Engineer with 2+ years of professional experience building web and mobile apps with **React**, **Next.js**, **Node.js** and **React Native**, including live European and US marketplaces and a multi-city grocery platform.",
-  "sections": ["summary", "skills", "experience", "education"],
+  "sections": ["summary", "skills", "experience", "ai", "education"],
+  "ai": "light",
   "skills": ["languages", "frontend", "backend", "databases", "testing-tools", "automation", "cloud", "ai-tools"],
   "experience": [
     { "id": "innovexle" },
-    { "id": "softbuses", "projects": ["city-online-mart", "by-secret", "visiblepaths", "softbuses-site"], "projectsLine": "City Online Mart, By-Secret, VisiblePaths, SoftBuses" },
+    { "id": "softbuses", "projects": ["city-online-mart", "by-secret", "visiblepaths", "softbuses-site"], "projectsLine": "" },
     { "id": "freelance", "bullets": ["fl-projects", "fl-scraping", "fl-n8n"] }
   ],
   "education": ["pucit"]
