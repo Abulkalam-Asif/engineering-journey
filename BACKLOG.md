@@ -1,6 +1,6 @@
 # Backlog
 
-Last updated: 2026-11-12
+Last updated: 2026-11-26
 
 Things still to do or decide. Each item has a stable ID (B-001, B-002, ...). Never reuse an ID. When an item is finished, move it to "Done" with its date and add a line to WORKLOG.md.
 
@@ -31,6 +31,7 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 | B-031 | U Devs (Full Stack Engineer, remote, USD): email sent 2026-11-26, CV archived (`job-search/applications.md`). Follow up on 2026-12-03 if no reply. Gaps in the post: Python, RAG, agentic AI (prepare only if called; claims table and prep list in the same note). | open |
 | B-032 | Cogent Labs (Full Stack Engineer, on-site Lahore, needs Python/Django): applied 2026-11-26 through the job page with the same CV (28 months, expected 170,000; details in `job-search/cogent-labs.md`). Follow up on 2026-12-03 if no reply. | open |
 | B-033 | Broadstone Technologies (Software Engineer Full Stack, on-site Lahore): applied 2026-11-26 through a Google Form with the same CV; details in `job-search/broadstone.md`. Follow up on 2026-12-03 if no reply. | open |
+| B-034 | Softonoma (Full Stack Developer, on-site Johar Town, English mandatory): submitted 2026-11-26 through the Google Form with the same CV (expected 180,000; details in `job-search/softonoma.md`). Follow up on 2026-12-03 if no reply. Prepare English: a two-minute spoken introduction and project explanation. | open |
 | B-017 | Clean `work/innovexle/daily-report.md` only if wanted: 8 stray "Muhammad Ali / Admin" lines, 3 duplicate lines, truncated lines, and a pasted chat message. The digest does not depend on it. | open |
 | B-020 | Prepare interview answers about the work setup (who the manager and team were, who can act as a reference), because the CV will name the live sites. | open |
 | B-021 | Find or create the editable source of the CV (which tool made the PDF?) and keep it in `cv/`. | blocked |
