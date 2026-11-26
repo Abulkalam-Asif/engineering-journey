@@ -28,6 +28,9 @@ work/<employer>/          one folder per employer
   work-summary.md         themed digest of the reports
   fleet-platform/         the second Innovexle project: facts, size, CV rules
 job-search/               timeline, compensation, applications
+  applications.md         one row per application: variant, commit, status, follow-up
+  submitted-cvs/          the exact PDF sent to each company (never edited)
+  <company>.md            claims made to that company and the prep list
 workflow/                 the Claude Code workflow, written up
 ```
 Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topic notes) are added when their first content arrives. A folder may get its own `CLAUDE.md` with rules for working in it.
@@ -47,7 +50,7 @@ The user reviews changes in VS Code source control and cannot read everything. E
 | 2 Skim | `notes:` | Notes about the user and their work. Skim when flagged. | `work/*/overview.md`, `work/*/work-summary.md`, other `job-search/*.md`, `workflow/`, `interview/`, `learning/` |
 | 3 Check output | `tooling:` | Tooling. Judge by what it produces (open the PDF), not by reading code. | `cv/build.mjs`, `cv/template.css` |
 | 4 Claude's context | `context:` | Never needs review. | `BACKLOG.md`, `WORKLOG.md`, the rest of this file, `.gitignore` |
-| Raw | | The user's own sources. Claude never edits them. | `work/*/daily-report.md` |
+| Raw | | The user's own sources, and records of what was sent. Claude never edits them. | `work/*/daily-report.md`, `job-search/submitted-cvs/*.pdf` (commit these with `notes:`) |
 
 - At the end of every turn that changed files, Claude states: "Review: ... Skim: ... Nothing else needs your eyes." For a Tier 1 change it names the exact rows or lines changed.
 - A new file needs a repo-map line, a tier, and a reason it cannot be a section of an existing file.
