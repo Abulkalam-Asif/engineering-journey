@@ -14,7 +14,7 @@
     { "id": "languages", "label": "Languages", "items": ["JavaScript", "TypeScript", "SQL"] },
     { "id": "frontend", "label": "Frontend", "items": ["React.js", "Next.js", "React Native (Expo)", "Redux Toolkit", "TanStack Query", "Tailwind CSS"] },
     { "id": "backend", "label": "Backend", "items": ["Node.js", "Express.js", "NestJS", "GraphQL", "REST APIs", "Socket.IO"] },
-    { "id": "databases", "label": "Databases", "items": ["MongoDB", "PostgreSQL", "TypeORM", "Firebase Firestore"] },
+    { "id": "databases", "label": "Databases", "items": ["MongoDB", "Firebase Firestore", "PostgreSQL", "TypeORM"] },
     { "id": "testing-tools", "label": "Testing & tools", "items": ["Jest", "Firebase Rules Unit Testing", "Postman", "Git"] },
     { "id": "automation", "label": "Automation", "items": ["Playwright (web scraping and automation)", "n8n"] },
     { "id": "cloud", "label": "Cloud & deployment", "items": ["Firebase (Auth, Cloud Functions)", "Azure Functions", "Vercel", "Netlify", "Heroku", "Cloudinary"] },
@@ -31,9 +31,9 @@
       "projects": [
         {
           "id": "exact-solution",
-          "title": "Exact Solution Marketplaces | exactsolution.com, b2b.exactsolution.com",
+          "title": "Exact Solution Marketplaces | exactsolution.com, b2b.exactsolution.com, exacttek.com",
           "stack": "React.js, Next.js, Express.js, MongoDB, Vercel",
-          "intro": "Worked with a team of senior engineers to develop and maintain the live **Exact Solution** refurbished-electronics marketplaces, serving European and US markets.",
+          "intro": "Worked with a team of senior engineers to develop and maintain the live **Exact Solution** refurbished-electronics marketplaces, including **ExactTek**, built for the US market, where I built the seller **KYC flow** and moved its data into the new production database.",
           "bullets": [
             { "id": "innovexle-support", "text": "Extended the **Customer Support** module on both platforms: made chat **real-time** (**Socket.IO**), and added **ticket escalation**, response deadlines (**SLAs**) with automatic alerts and a **seller performance score** that feeds buy-box ranking, so no request goes unnoticed." },
             { "id": "innovexle-promo", "text": "Built the **Promo Codes and Discounts** modules from scratch: vendors and admins discount products or categories, and admins create public, personalised and free-delivery **promo codes**. The engine ran the platform's month-long **Black Friday sale** in November 2026." },

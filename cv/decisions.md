@@ -107,6 +107,9 @@ Eight groups, about 30 items, each backed by a project or by the user's statemen
 | Exchange rates | Pricing bullet now says "daily exchange rates from the Stripe FX Quotes API" (user, 2026-11-26). | The report shows a first version with ECB rates from Frankfurter (June), then Stripe FX Quotes work. Be ready to say why it changed. |
 | Left as is | Education (no year), Fleet bullets splitting across the page, "Built" repeated. | User's call. |
 
+## ExactTek (2026-11-26)
+ExactTek (exacttek.com) is a live marketplace built for the US market on the B2C codebase. It is merged into the Exact Solution project, not a separate project (user's call, no new lines): the project title lists exacttek.com, and the intro says "including ExactTek, built for the US market, where I built the seller KYC flow and moved its data into the new production database". Sources: the user's statement that the KYC flow is new work after 2026-11-11 (the daily report ends 2026-11-11, so those entries are not in it yet: add them to `work/innovexle/daily-report.md`); the report's 2026-10-15 entries for the data move (a mongosh copy script with a dry-run mode, 141 collections, matching counts and indexes, plus a mixed-content API URL fix on exacttek.com). Interview prep for KYC: the B2C KYC flow in the report (4-section form, generated PDF the seller signs, critical-field changes force a re-sign, PDF safety scan on uploads, admin approvals with dates and an audit log) shows how the flow works; be ready to say what is specific to the US version.
+
 ## Innovexle bullets (2026-11-24, draft, awaiting review)
 Rules from the user: bullets state the functionality at a high level plus its impact on the live platform; each bullet carries a few **keywords** that become the interview-prep list; verbs match the user's real part ("Built" only for from-scratch work, otherwise "Extended", "Implemented", "Integrated"). Impacts come from the daily report or are mild, sensible inferences.
 
