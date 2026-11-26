@@ -8,6 +8,7 @@ Last updated: 2026-11-12
   - B2C: `exactsolution.com`
   - B2B: `b2b.exactsolution.com`
   - **ExactSyn is the staging environment of the B2B site** (user-confirmed 2026-11-12).
+- **Second project (from 2026-10):** Fleet Command Center, an admin site for GonzoCar (gonzocar.com), a US car-rental company. Facts in `work/fleet-platform/overview.md`.
 - Exactflow and i-focus.pl appeared in an old security export. They are not part of the user's work.
 
 ## Arrangement (context only, keep it off the CV)
