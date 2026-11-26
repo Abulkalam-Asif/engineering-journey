@@ -124,11 +124,11 @@ function renderJob(job, sel) {
     <div class="row"><div class="org">${esc(job.org)}</div><div class="right">${esc(job.dates)}</div></div>
     <div class="row"><div class="role">${esc(job.role)}</div><div class="right">${esc(job.location || "")}</div></div>
     ${job.tagline ? `<div class="tagline">${esc(job.tagline)}</div>` : ""}
-    ${job.projectsLine ? `<div class="projects-line"><strong>Projects:</strong> ${esc(job.projectsLine)}</div>` : ""}
+    ${(sel.projectsLine ?? job.projectsLine) ? `<div class="projects-line"><strong>Projects:</strong> ${esc(sel.projectsLine ?? job.projectsLine)}</div>` : ""}
   </div>
   ${bullets ? bulletList(bullets) : ""}
   ${projects ? projects
-    .map((pr) => `<div class="project"><h3>${esc(pr.title)} <span class="stack">• ${esc(pr.stack)}</span></h3>${bulletList(pr.bullets)}</div>`)
+    .map((pr) => `<div class="project"><h3>${esc(pr.title)} <span class="stack">• ${esc(pr.stack)}</span></h3>${pr.intro ? `<p class="intro">${rich(pr.intro)}</p>` : ""}${bulletList(pr.bullets)}</div>`)
     .join("") : ""}
 </div>`;
 }
