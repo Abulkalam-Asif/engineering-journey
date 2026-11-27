@@ -32,8 +32,12 @@ job-search/               timeline, compensation, applications
   submitted-cvs/          the exact PDF sent to each company (never edited)
   <company>.md            claims made to that company and the prep list
 workflow/                 the Claude Code workflow, written up
+interview/                interview preparation in parallel tracks (rules in its own CLAUDE.md)
+  plan.md                 tracks, weekly rhythm, coverage table with a level per topic
+  log.md                  real interview questions and what to fix (feeds the priorities)
+  <track>/                topic files and drills/, added when the first topic of a track arrives
 ```
-Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topic notes) are added when their first content arrives. A folder may get its own `CLAUDE.md` with rules for working in it.
+A `learning/` folder (topic notes) is added when its first content arrives. A folder may get its own `CLAUDE.md` with rules for working in it.
 
 ## Session protocol
 - **Start:** read this file, `BACKLOG.md`, the latest entries in `WORKLOG.md`, and the `CLAUDE.md` of the folder being worked in, if there is one.

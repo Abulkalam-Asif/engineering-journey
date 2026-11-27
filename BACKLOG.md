@@ -18,7 +18,8 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 | ID | Item | Status |
 |---|---|---|
 | B-027 | CV for WAMO Labs, target 2026-11-14 or 2026-11-15. Positioned as Software Engineer (titles on the CV stay factual). Notes and answers in `job-search/wamo-labs.md`. Steps: 1) skills audit (B-003, B-019), because every listed skill gets probed; 2) Innovexle bullets for the strongest themes (B-007), which carry the "Software Engineer" case; 3) AI section: level 0; 4) create `cv/variants/wamo-labs.json`, build, review; 5) send the PDF to Hasnain. | in progress 2026-11-26: the `mern` CV was sent to Hasnain; the `wamo-labs` variant is built and waits in case he asks for the lighter version. |
-| B-028 | Prepare the WAMO Labs interview fundamentals: OOP pillars, overloading and overriding, basic DSA, SQL vs NoSQL and small queries, a simple coding or logic problem. About an hour per topic, as Hasnain said. Overlaps B-014 and B-015. Create `interview/` for the notes. | open |
+| B-028 | Prepare the WAMO Labs interview fundamentals: OOP pillars, overloading and overriding, basic DSA, SQL vs NoSQL and small queries, a simple coding or logic problem. About an hour per topic, as Hasnain said. Overlaps B-014 and B-015. `interview/` created 2026-11-27; the WAMO topics are F-01 to F-21 in `interview/plan.md`. | in progress |
+| B-040 | Interview preparation programme: five parallel tracks (Fundamentals, Stack, Projects, Architecture, Communication) with a weekly rhythm and a level per topic, in `interview/plan.md`. Skeleton built 2026-11-27. Next: start the "Start here" list (OOP in C++ first). Includes B-013, B-014, B-015 as topics. | in progress |
 
 ## CV: new content
 
