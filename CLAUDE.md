@@ -42,7 +42,7 @@ Folders for `interview/` (SQL, system design, behavioural) and `learning/` (topi
 - Use absolute dates (YYYY-MM-DD). Never "today" or "last month".
 
 ## Review tiers (what the user must read)
-The user reviews changes in VS Code source control and cannot read everything. Every file belongs to one tier. One commit holds files of one tier only, and its message starts with the tier prefix, so the commit list shows what needs reading.
+The user reviews changes in VS Code source control and cannot read everything. Every file belongs to one tier. A commit never mixes Tier 1 with another tier, and its message starts with the tier prefix, so the commit list shows what needs reading. One piece of work (for example one job application: note, tracker row, backlog, worklog) is one commit, with the highest-tier prefix among its files (`notes:`); do not split it per tier (user, 2026-11-27).
 
 | Tier | Prefix | What it is | Files |
 |---|---|---|---|
