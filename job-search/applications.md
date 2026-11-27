@@ -1,6 +1,6 @@
 # Applications
 
-Last updated: 2026-11-26
+Last updated: 2026-11-27
 
 One row per application. For each one, the exact PDF that was sent is kept in `submitted-cvs/` and never edited. Name: `<company>_<yyyy-mm-dd>_<variant>_<commit>.pdf`, where the commit is the repo commit the CV was built from. This table answers "which CV did company X get, and what did it claim?"
 
@@ -24,4 +24,5 @@ One row per application. For each one, the exact PDF that was sent is kept in `s
 | CacheLogic | Software Engineer (onsite, Lahore; 1-3 or 2-4 years) | 2026-11-26 | `mern` at `dd64d3a` | same file as U Devs: `submitted-cvs/udevs_2026-11-26_mern_dd64d3a.pdf` | `cachelogic.md` | Submitted through the Cheesyhire form (no reference number). Page said they will reply soon | 2026-12-03 | 170,000 PKR a month (form, 2026-11-26; current 130,000) |
 | Mammoth-AI | Full Stack Engineer (on-site, Lahore; asks 3-5 years) | 2026-11-27 | `mern` at `dd64d3a` | same file as U Devs: `submitted-cvs/udevs_2026-11-26_mern_dd64d3a.pdf` | `mammoth-ai.md` | Applied through Taraki (step 1 seen; 14-day notice). Experience bar and AWS, Docker, Redis gaps | 2026-12-04 | 170,000 PKR a month (form, 2026-11-27; current 130,000) |
 | HR Navigator (Belgian HR-tech startup) | Junior to Mid-Level Full Stack Developer, Web & Mobile (on-site, Model Town, Lahore; 2-4 years; 170K-220K) | 2026-11-27 | `mern` at `dd64d3a` | same file as U Devs: `submitted-cvs/udevs_2026-11-26_mern_dd64d3a.pdf` | `navigator-hr.md` | Applied through the careers page (notice entered as 10 days). Asks 1+ year of React Native | 2026-12-04 | 190,000 PKR a month (form, 2026-11-27; current 130,000) |
+| Devfied | MERN Stack Developer (on-site, Lahore; 2+ years) | 2026-11-27 (time not recorded) | `mern` at `dd64d3a` | same file as U Devs: `submitted-cvs/udevs_2026-11-26_mern_dd64d3a.pdf` | `devfied.md` | Sent by email to `hr@devfied.com` (Gmail draft checked from a screenshot: 124K attachment). Agile, AWS and Docker not claimed | 2026-12-04 | none |
 | Muzaffar (previous project manager) | a person, not a company: shared the CV, purpose not recorded | date not recorded | `mern` at `dd64d3a` (user, 2026-11-26) | same file as U Devs: `submitted-cvs/udevs_2026-11-26_mern_dd64d3a.pdf` | none | Shared | | none |

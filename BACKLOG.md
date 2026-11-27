@@ -1,6 +1,6 @@
 # Backlog
 
-Last updated: 2026-11-26
+Last updated: 2026-11-27
 
 Things still to do or decide. Each item has a stable ID (B-001, B-002, ...). Never reuse an ID. When an item is finished, move it to "Done" with its date and add a line to WORKLOG.md.
 
@@ -36,6 +36,7 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 | B-036 | CacheLogic (Software Engineer, onsite Lahore, 1-3 years): submitted 2026-11-26 through the Cheesyhire form with the same CV (expected 170,000; details in `job-search/cachelogic.md`). Follow up on 2026-12-03 if no reply. Prepare OOP and basic data structures. | open |
 | B-037 | Mammoth-AI (Full Stack Engineer, on-site Lahore, asks 3-5 years): applied 2026-11-27 through Taraki with the same CV (expected 170,000, notice 14 days; details in `job-search/mammoth-ai.md`). Follow up on 2026-12-04 if no reply. Gaps: AWS, Docker, CI/CD, Redis, Azure AD, SP-API (prepare only if called; not claimed). | open |
 | B-038 | HR Navigator, Belgian HR-tech startup (Junior to Mid-Level Full Stack, Web & Mobile, on-site Model Town Lahore, 170K-220K): applied 2026-11-27 through the careers page with the same CV (expected 190,000, notice entered as 10 days; details in `job-search/navigator-hr.md`). Follow up on 2026-12-04 if no reply. Best fit so far; prepare NestJS, React Native timeline (they ask 1+ year), OAuth and Redis basics. | open |
+| B-039 | Devfied (MERN Stack Developer, on-site Lahore, 2+ years): email sent to `hr@devfied.com` on 2026-11-27 with the same CV (details in `job-search/devfied.md`). Follow up on 2026-12-04 if no reply. Not claimed: Agile, AWS, Docker. Prepare JWT and auth explanations, TypeScript basics, two REST integrations, and what Agile looked like at Innovexle. | open |
 | B-017 | Clean `work/innovexle/daily-report.md` only if wanted: 8 stray "Muhammad Ali / Admin" lines, 3 duplicate lines, truncated lines, and a pasted chat message. The digest does not depend on it. | open |
 | B-020 | Prepare interview answers about the work setup (who the manager and team were, who can act as a reference), because the CV will name the live sites. | open |
 | B-021 | Find or create the editable source of the CV (which tool made the PDF?) and keep it in `cv/`. | blocked |
