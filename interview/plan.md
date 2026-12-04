@@ -6,7 +6,27 @@ Last updated: 2026-11-27. Owns: the tracks, the weekly rhythm and the coverage t
 - **Time:** 1 to 2 hours on each weekday, 3 to 4 hours over the weekend (about 8 to 14 hours a week).
 - **DSA / LeetCode:** JavaScript or TypeScript.
 - **OOP:** C++ terms first (the classic definitions), then the JavaScript / TypeScript equivalent.
-- **Unit of work:** a **topic**, about one hour. Levels 0 to 3 are defined in `CLAUDE.md`; only level 3 counts as ready.
+- **Unit of work:** a **topic**. Levels 0 to 3 are defined in `CLAUDE.md`; only level 3 counts as ready.
+- **Approach (user, 2026-11-28): breadth first.** There are only a few weeks, so pass 1 covers every topic with a short card and pass 2 goes deep on the major ones. See "Passes".
+
+## Passes
+| | Pass 1: breadth | Pass 2: depth |
+|---|---|---|
+| Goal | Know what it is, the usual questions and one-line answers; answer a short quick check once | Drill without AI; explain aloud |
+| Ends at | Level 1 | Levels 2 and 3 |
+| Starts | Now | When pass 1 covers the major topics; order from `log.md` and the weakest pass 1 answers |
+
+Pass 1 size (estimate, about 24 hours, so 2 to 3 weeks at the hours above):
+
+| Track | Pass 1 content | About |
+|---|---|---|
+| F | OOP in one card (F-01 to F-03); DSA as one pattern overview with one solved problem per pattern (F-04 to F-12); SQL and databases (F-13 to F-18) with real queries; HTTP and auth (F-19, F-20); logic problems run in the background (F-21) | 7 h |
+| S | One card per technology: deep ones about 30 minutes, working ones 20, brief ones 10 | 8 h |
+| P | One recall card per feature, about 12 minutes, told aloud | 4 h |
+| A | One short design sketch each | 2 h |
+| C | Introduction, project explanation, AI answer, salary and notice, stories | 2 h |
+
+Pass 1 order is by interview likelihood, not by track: follow the list below first, then the rest.
 
 ## Tracks
 | Track | Covers | Hands-on part |
@@ -34,7 +54,7 @@ Last updated: 2026-11-27. Owns: the tracks, the weekly rhythm and the coverage t
 3. **The log decides priority.** After each real interview, record what was asked in `log.md` and move those topics up.
 4. **Do not claim what is not here.** Redis, Docker, AWS, CI/CD and Python are not on the CV. They get a short "only if asked" card later, not a track slot.
 
-## Start here (first two weeks, about 16 to 28 topic-hours)
+## Pass 1 order: start here
 Chosen from the applications so far (`job-search/*.md`, BACKLOG B-028 to B-038):
 1. F-01, F-02, F-03: OOP in C++ (WAMO, CacheLogic).
 2. F-13, F-14, F-15: SQL vs NoSQL, basics, joins (WAMO, and PostgreSQL is on the CV).
@@ -42,6 +62,7 @@ Chosen from the applications so far (`job-search/*.md`, BACKLOG B-028 to B-038):
 4. F-20 JWT and OAuth (Buggcy, HR Navigator) and S-09 MongoDB indexing (Buggcy).
 5. C-01 the two-minute introduction (Softonoma, Buggcy: English mandatory).
 6. F-04 to F-06: Big-O, arrays, hash maps (CacheLogic, WAMO).
+7. Then the rest of F, the deep S cards (JavaScript, TypeScript, React, Next.js, Node, Express), the P cards, the working and brief S cards, A and C.
 
 ## Coverage table
 Level: 0 not started, 1 read, 2 drilled (no AI), 3 can explain. IDs are stable; never reuse one.
@@ -49,9 +70,9 @@ Level: 0 not started, 1 read, 2 drilled (no AI), 3 can explain. IDs are stable; 
 ### F: Fundamentals
 | ID | Topic | Level | Note |
 |---|---|---|---|
-| F-01 | OOP pillars in C++: encapsulation, abstraction, inheritance, polymorphism | 0 | WAMO list |
-| F-02 | Overloading vs overriding, virtual functions, compile-time vs run-time binding; then the JS/TS answer | 0 | WAMO list |
-| F-03 | Other OOP basics: constructors and destructors, access specifiers, abstract class vs interface, composition vs inheritance, SOLID in brief | 0 | |
+| F-01 | OOP pillars in C++: encapsulation, abstraction, inheritance, polymorphism | 0 | WAMO list. Card: `fundamentals/oop.md` (written 2026-11-28, not yet read) |
+| F-02 | Overloading vs overriding, virtual functions, compile-time vs run-time binding; then the JS/TS answer | 0 | WAMO list. Same card |
+| F-03 | Other OOP basics: constructors and destructors, access specifiers, abstract class vs interface, composition vs inheritance, SOLID in brief | 0 | Same card |
 | F-04 | Big-O and how to analyse a solution | 0 | |
 | F-05 | Arrays and strings: two pointers, sliding window | 0 | |
 | F-06 | Hash maps and sets: counting, lookup | 0 | |
