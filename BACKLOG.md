@@ -1,6 +1,6 @@
 # Backlog
 
-Last updated: 2026-11-27
+Last updated: 2026-12-05
 
 Things still to do or decide. Each item has a stable ID (B-001, B-002, ...). Never reuse an ID. When an item is finished, move it to "Done" with its date and add a line to WORKLOG.md.
 
@@ -18,8 +18,9 @@ Statuses: `open`, `blocked` (waiting on the user), `in progress`, `done`.
 | ID | Item | Status |
 |---|---|---|
 | B-027 | CV for WAMO Labs, target 2026-11-14 or 2026-11-15. Positioned as Software Engineer (titles on the CV stay factual). Notes and answers in `job-search/wamo-labs.md`. Steps: 1) skills audit (B-003, B-019), because every listed skill gets probed; 2) Innovexle bullets for the strongest themes (B-007), which carry the "Software Engineer" case; 3) AI section: level 0; 4) create `cv/variants/wamo-labs.json`, build, review; 5) send the PDF to Hasnain. | in progress 2026-11-26: the `mern` CV was sent to Hasnain; the `wamo-labs` variant is built and waits in case he asks for the lighter version. |
-| B-028 | Prepare the WAMO Labs interview fundamentals: OOP pillars, overloading and overriding, basic DSA, SQL vs NoSQL and small queries, a simple coding or logic problem. About an hour per topic, as Hasnain said. Overlaps B-014 and B-015. `interview/` created 2026-11-27; the WAMO topics are F-01 to F-21 in `interview/plan.md`. | in progress |
-| B-040 | Interview preparation programme: five parallel tracks (Fundamentals, Stack, Projects, Architecture, Communication) with a weekly rhythm and a level per topic, in `interview/plan.md`. Skeleton built 2026-11-27. Next: start the "Start here" list (OOP in C++ first). Includes B-013, B-014, B-015 as topics. | in progress |
+| B-028 | Prepare the WAMO Labs interview fundamentals: OOP pillars, overloading and overriding, basic DSA, SQL vs NoSQL and small queries, a simple coding or logic problem. About an hour per topic, as Hasnain said. Overlaps B-014 and B-015. `interview/` created 2026-11-27; the WAMO topics are F-01 to F-21 in `interview/plan.md`. 2026-12-05: the onsite coding assessment was taken (B-041); the coding sprint is written up in `interview/plan.md`. OOP quick-check answers and SQL are still to do. | in progress |
+| B-040 | Interview preparation programme: five parallel tracks (Fundamentals, Stack, Projects, Architecture, Communication) with a weekly rhythm and a level per topic, in `interview/plan.md`. Skeleton built 2026-11-27. Next: start the "Start here" list (OOP in C++ first). Includes B-013, B-014, B-015 as topics. 2026-12-05: a coding sprint (7 hard problems, `interview/fundamentals/coding-rulebook.md` and `drills/`) came first because of the WAMO assessment; the normal rhythm resumes in a new chat. | in progress |
+| B-041 | WAMO Labs coding assessment (onsite, 2026-12-05) is taken. Do: 1) the user tells Claude the real problems and how it went, then add them to `interview/log.md` and set the fix topics; 2) 2026-12-06: record the result (offers go out that day) in `job-search/applications.md`; 3) if there is another round, prepare it from `job-search/wamo-labs.md`. Optional leftovers from the sprint: solve Q7 (alien dictionary) and Q2 (Word Search II), `drills/04_valid_parentheses.js`, then rewrite the Q7 rules in the user's words. | open |
 
 ## CV: new content
 

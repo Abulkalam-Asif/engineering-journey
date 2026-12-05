@@ -1,6 +1,6 @@
 # WAMO Labs (referral through Hasnain Shehzad)
 
-Last updated: 2026-11-14
+Last updated: 2026-12-05 (see "Update 2026-12-05" at the bottom: coding assessment taken)
 Status: **CV target: today or tomorrow (2026-11-14 or 2026-11-15)**, then interview preparation. Deadline is flexible. Source of everything below: the user's chat with Hasnain, written down on 2026-11-14 from Urdu voice notes, translated by Claude. Items marked **(confirm)** are unclear in the transcription or second-hand.
 
 ## The referral
@@ -55,9 +55,15 @@ Proposed, not yet decided:
 4. Build it as a new variant `cv/variants/wamo-labs.json` from the web master; theme `blue` or `mono`. Send the PDF to Hasnain.
 
 ## Still unknown
-- The interview date, and the technical assessment format (take-home, live coding, or quiz). Ask Hasnain when the CV goes in.
+- ~~The interview date and the technical assessment format~~ answered on 2026-12-05 (see the last section). Still unknown: what the later rounds are, and whether there is a technical interview after the assessment.
 
 ## Update 2026-11-26: the CV and the AI section
 - The `mern` CV (commit `dd64d3a`) went to U Devs and to Muzaffar. **Hasnain has not received a CV yet.**
 - That CV has a "Development Workflow" section (custom Claude Code workflows). Hasnain's advice (above) was not to look over-dependent on AI. Open question: send him the same CV, or a `wamo-labs` variant without the section (level 0). Claude's suggestion: a variant without the section, "Software Engineer" in the header line, Skills ordered for Node/Express, Next.js, React and PostgreSQL, and the workflow kept as an interview answer. Decision is the user's. **Decided 2026-11-26:** keep a lighter section (not drop it). Variant `cv/variants/wamo-labs.json` is built and waits for the user's review; nothing is sent to Hasnain yet. **Done 2026-11-26:** the user sent Hasnain the same CV as U Devs (`mern`, commit `dd64d3a`). The `wamo-labs` variant (lighter section) is ready if he asks for it; archive it in `submitted-cvs/` when it is sent.
+
+## Update 2026-12-05: coding assessment taken
+- **Onsite coding assessment at WAMO Labs, 2026-12-05, 12:00. Taken.** Offers go out 2026-12-06. Result not known yet.
+- Format (from the colleague): no IDE or IntelliSense, no logs or prints, you write only the body of a given function, two visible sample tests, hidden tests decide, graded on syntax and logic. Problems take plain arrays or numbers (trees come as level-order arrays).
+- Preparation used the colleague's list of 7 hard problems; the rules per problem are in `interview/fundamentals/coding-rulebook.md`, the practice files in `interview/fundamentals/drills/`. Details and what was solved: `interview/plan.md` ("Sprint outcome").
+- Not recorded yet: which problems were really asked and how it went. The user adds them to `interview/log.md`.
 

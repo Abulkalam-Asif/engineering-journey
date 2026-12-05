@@ -1,6 +1,6 @@
 # Interview preparation plan
 
-Last updated: 2026-11-27. Owns: the tracks, the weekly rhythm and the coverage table (every topic and its level). Rules for working here: `CLAUDE.md`. Real questions asked: `log.md`. Source for the WAMO fundamentals: `job-search/wamo-labs.md`.
+Last updated: 2026-12-05. Owns: the tracks, the weekly rhythm and the coverage table (every topic and its level). Rules for working here: `CLAUDE.md`. Real questions asked: `log.md`. Source for the WAMO fundamentals: `job-search/wamo-labs.md`.
 
 ## Set-up (user, 2026-11-27)
 - **Time:** 1 to 2 hours on each weekday, 3 to 4 hours over the weekend (about 8 to 14 hours a week).
@@ -8,6 +8,38 @@ Last updated: 2026-11-27. Owns: the tracks, the weekly rhythm and the coverage t
 - **OOP:** C++ terms first (the classic definitions), then the JavaScript / TypeScript equivalent.
 - **Unit of work:** a **topic**. Levels 0 to 3 are defined in `CLAUDE.md`; only level 3 counts as ready.
 - **Approach (user, 2026-11-28): breadth first.** There are only a few weeks, so pass 1 covers every topic with a short card and pass 2 goes deep on the major ones. See "Passes".
+
+## Sprint: coding assessment 2026-12-05, 12:00, onsite at WAMO Labs (user, 2026-12-04)
+**Status (2026-12-05): taken.** The result is not known yet; offers go out 2026-12-06. The questions asked and how it went are not recorded yet (BACKLOG B-041, `log.md`). What the sprint produced is under "Sprint outcome" below.
+
+Fresh-grad style assessment: problem solving, graded on syntax and logic. **Language: JavaScript** (user, 2026-12-04: C++ was rusty, this machine has no compiler, and JavaScript is on the allowed list). Laptop required, arrive 11:45. Offers go out 2026-12-06 for those who pass, and interviews may follow, so the sprint overrides the normal rhythm until then. All code is written by the user, no AI; Claude gives the problem, the user writes and compiles, Claude reviews.
+
+| Block | Time | Content |
+|---|---|---|
+| 1 | 2026-12-04, about 1.5 h | Node working (`node --version`); JS toolkit (`fundamentals/js-toolkit.md`); then one problem per pattern: hash map, two pointers, sliding window, stack, binary search (about 12 min each) |
+| 2 | 2026-12-04, 20:00 to 22:00 | Strings and counting, sorting with a comparator, linked list, recursion, tree depth, BFS or DFS on a grid; the last 40 minutes are two timed problems (25 min each) |
+| 3 | 2026-12-05, 07:00 to 10:00 | Colleague's sample problems first; then two timed mocks (60 min each, written like the real thing); review mistakes; **no new topics after 09:30** |
+| Go | 2026-12-05, 10:45 | Leave. Charger, laptop with a working compiler, ID |
+
+Drill files: `fundamentals/drills/NN_name.js`, one per problem, with its own tests at the bottom; run with `node <file>`. Ask the colleague how input is given (function signature or stdin); the toolkit has a template for both.
+
+### Sprint outcome (2026-12-05)
+- **Test environment (told by the colleague):** no VS Code or IntelliSense, no logs or prints; you write only the body of a given function; two visible sample tests; Run says only pass or fail; hidden tests decide. Every problem takes a plain array or number and returns a value (the tree problems take a level-order array, `null` = no node).
+- **Practice set:** the colleague's "Coding Hard Questions" (7 problems; the PDF is not kept in the repo). Drill files `fundamentals/drills/05` to `09` follow it, each with small and large (10,000-element) tests. Approach: understand and write each once, learn the rules rather than the code, retype from a blank Notepad file.
+
+| Problem | Pattern | Drill file | State on 2026-12-05 |
+|---|---|---|---|
+| Q1 running median | two heaps | `07_running_median.js` | user wrote it from memory, 10 minutes |
+| Q2 Word Search II | trie + DFS | none | skipped (time) |
+| Q3 serialize / deserialize tree | queue; the 2-line `join` / `split` version is accepted | `09_serialize_tree.js` | passes (user's simple version) |
+| Q4 max path sum | tree from array + recursion | `08_max_path_sum.js` | solution written by Claude, 16 tests pass; user retyped it in Notepad in the final hour |
+| Q5 minimum window | sliding window | `05_min_window.js` | user, 14 tests pass |
+| Q6 merge k sorted lists | min-heap of entries | `06_merge_k_lists.js` | user, heap version passes 15 tests |
+| Q7 alien dictionary | topological sort | none | rules drafted in the rulebook only, never solved |
+
+- **Rules for each problem** (the thing to recite before typing): `fundamentals/coding-rulebook.md`. Min-heap code: `fundamentals/js-toolkit.md`. Q3 and Q7 rules there are still drafts, to rewrite in the user's words.
+- **Lessons:** long explanations cost too much time; give the idea and the skeleton first, detail on request. A min-heap was needed by two problems and took longer than planned (about 1.5 hours with the dry runs). `04_valid_parentheses.js` was never attempted; OOP quick-check answers (`fundamentals/oop.md`) are still outstanding.
+- **Next:** wait for 2026-12-06. If there is an interview round, the normal rhythm resumes with the WAMO prep list (F-01 to F-03 OOP, F-13 to F-15 SQL) and `job-search/wamo-labs.md`; either way, record the real questions in `log.md` first.
 
 ## Passes
 | | Pass 1: breadth | Pass 2: depth |
